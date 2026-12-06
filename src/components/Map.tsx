@@ -129,6 +129,61 @@ for (const schedule of RapidPenangSchedule) {
   }
 }
 
+const LOOP_ROUTES = new Set([
+  // Main Rapid KL routes
+  "U2000",
+  "U3000",
+  "U3020",
+  "U4000",
+  "U5800",
+  "U6500",
+
+  // MRT / LRT feeder and other Rapid KL routes
+  "T1000",
+  "T1010",
+  "T1020",
+  "T1030",
+  "T1090",
+  "T1210",
+  "T1520",
+  "T2230",
+  "T4000",
+  "T4010",
+  "T4020",
+  "T4060",
+  "T4070",
+  "T4090",
+  "T4100",
+  "T4500",
+  "T4610",
+  "T4620",
+  "T4630",
+  "T4640",
+  "T5050",
+  "T5070",
+  "T5110",
+  "T5590",
+  "T5800",
+  "T5890",
+  "T6000",
+  "T6010",
+  "T6020",
+  "T6030",
+  "T6400",
+  "T7870",
+  "T7880",
+  "T7900",
+  "T8010",
+  "T8070",
+  "T8100",
+  "T8110",
+  "T8130",
+  "T8150",
+  "T8160",
+  "T8170",
+  "T8520",
+]);
+
 function darkenHex(hex: string, percent = 10) {
   hex = hex.replace("#", "");
 
@@ -2196,7 +2251,6 @@ export function VehiclesMarker({
     }
 
     function avlToVehicle(bus: AvlVehicle): IVehiclePosition {
-      // console.log(bus);
       if (
         bus.is_inside_endstop === "depot" ||
         bus.is_inside_endstop === "end"
@@ -2204,28 +2258,42 @@ export function VehiclesMarker({
         return {};
       }
 
-      let directionId: number;
-      if (
-        bus.route === "T310" ||
-        bus.route === "CAT" ||
-        bus.route === "103" ||
-        bus.route === "CT15"
-      ) {
-        directionId = rapidPenangDirectionByTripId.get(bus.trip_no) ?? 1;
-      } else {
-        const scheduleDirectionId = rapidPenangDirectionByTripId.get(
-          bus.trip_no,
-        );
-        if (scheduleDirectionId !== undefined) {
-          directionId = scheduleDirectionId;
-
-          if (bus.route === "304") {
-            directionId = directionId === 1 ? 0 : 1;
-          }
-        } else if (bus.dir === "01") {
-          directionId = 1;
-        } else {
+      let directionId = 0;
+      if (bus.region === "rkl") {
+        if (bus.route.startsWith("P1")) {
           directionId = 0;
+        } else if (LOOP_ROUTES.has(bus.route)) {
+          directionId = 0;
+        } else {
+          if (bus.dir === "01") {
+            directionId = 1;
+          } else {
+            directionId = 0;
+          }
+        }
+      } else if (bus.region === "rp") {
+        if (
+          bus.route === "T310" ||
+          bus.route === "CAT" ||
+          bus.route === "103" ||
+          bus.route === "CT15"
+        ) {
+          directionId = rapidPenangDirectionByTripId.get(bus.trip_no) ?? 1;
+        } else {
+          const scheduleDirectionId = rapidPenangDirectionByTripId.get(
+            bus.trip_no,
+          );
+          if (scheduleDirectionId !== undefined) {
+            directionId = scheduleDirectionId;
+
+            if (bus.route === "304") {
+              directionId = directionId === 1 ? 0 : 1;
+            }
+          } else if (bus.dir === "01") {
+            directionId = 1;
+          } else {
+            directionId = 0;
+          }
         }
       }
 
@@ -2233,7 +2301,7 @@ export function VehiclesMarker({
         trip: {
           tripId: bus.trip_no,
           routeId: bus.route,
-          directionId,
+          directionId: directionId,
         },
         vehicle: {
           id: bus.bus_no,
