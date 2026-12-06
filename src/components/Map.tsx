@@ -2260,18 +2260,14 @@ export function VehiclesMarker({
 
       let directionId = 0;
       if (bus.region === "rkl") {
-        if (bus.route.startsWith("P1")) {
+        if (bus.route.startsWith("P1") || LOOP_ROUTES.has(bus.route)) {
           directionId = 0;
-        } else if (LOOP_ROUTES.has(bus.route)) {
-          directionId = 0;
+        } else if (bus.dir === "01") {
+          directionId = 1;
         } else {
-          if (bus.dir === "01") {
-            directionId = 1;
-          } else {
-            directionId = 0;
-          }
+          directionId = 0;
         }
-      } else if (bus.region === "rp") {
+      } else if (bus.region === "rpg") {
         if (
           bus.route === "T310" ||
           bus.route === "CAT" ||
