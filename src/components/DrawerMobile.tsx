@@ -300,7 +300,47 @@ export function DrawerMobile({
               <div className="min-h-0 flex-1 flex flex-col overflow-hidden">
                 <div className="p-2 py-0 flex justify-between items-center">
                   <div
-                    className={`border-2 font-semibold ${provider === "rkl" && route?.directions[0].route_long_name === route?.route_short_name ? "border-[#28ab78]" : route.route_id === "B1000" ? "bg-[#115740] border-none" : provider !== "rkl" && provider !== "rp" ? "border-pink-500" : "border-red-500"} rounded-lg px-2`}
+                    className={`border-2 font-semibold ${
+                      provider === "rkl" &&
+                      route?.directions[0].route_long_name ===
+                        route?.route_short_name
+                        ? "border-[#28ab78]"
+                        : route.route_id === "B1000"
+                        ? "bg-[#115740] border-none"
+                        : route.route_id === "GOKL-01-(GREEN)"
+                        ? "border-[#28ab78]"
+                        : route.route_id === "GOKL-02-(PURPLE)"
+                        ? "border-[#9b59b6]"
+                        : route.route_id === "GOKL-03-(RED)"
+                        ? "border-[#e74c3c]"
+                        : route.route_id === "GOKL-04-(BLUE)"
+                        ? "border-[#3498db]"
+                        : route.route_id === "GOKL-05-(ORANGE)"
+                        ? "border-[#e67e22]"
+                        : route.route_id === "GOKL-06-(PINK)"
+                        ? "border-[#fd79a8]"
+                        : route.route_id === "GOKL-07-(TURQUOISE)"
+                        ? "border-[#1abc9c]"
+                        : route.route_id === "GOKL-08-(MAROON)"
+                        ? "border-[#800000]"
+                        : route.route_id === "GOKL-09-(CHOCOLATE)"
+                        ? "border-[#8d5524]"
+                        : route.route_id === "GOKL-10-(PARROT-GREEN)"
+                        ? "border-[#8bc34a]"
+                        : route.route_id === "GOKL-11-(GREY)"
+                        ? "border-[#7f8c8d]"
+                        : route.route_id === "GOKL-12-(CREAM)"
+                        ? "border-[#d4ac6e]"
+                        : route.route_id === "GOKL-13-(MAGENTA)"
+                        ? "border-[#d63384]"
+                        : route.route_id === "GOKL-14"
+                        ? "border-[#008080]"
+                        : route.route_id === "GOKL-15"
+                        ? "border-[#1e3799]"
+                        : provider !== "rkl" && provider !== "rp"
+                        ? "border-pink-500"
+                        : "border-red-500"
+                    } rounded-lg px-2`}
                   >
                     {route?.route_short_name}
                   </div>
@@ -393,8 +433,8 @@ export function DrawerMobile({
                                   route?.route_short_name
                                   ? "bg-[#28ab78]"
                                   : provider !== "rkl" && provider !== "rp"
-                                    ? "bg-pink-500"
-                                    : "bg-[#78BFF5]"
+                                  ? "bg-pink-500"
+                                  : "bg-[#78BFF5]"
                               } z-10`}
                             ></div>
                             {/* Vertical line */}
@@ -404,7 +444,15 @@ export function DrawerMobile({
                               )[0].stops.length -
                                 1 && (
                               <div
-                                className={` h-full w-1 ${provider === "rkl" && route?.directions[0].route_long_name === route?.route_short_name ? "bg-[#28ab78]" : provider !== "rkl" && provider !== "rp" ? "bg-pink-500" : "bg-[#87CEFA]"}`}
+                                className={` h-full w-1 ${
+                                  provider === "rkl" &&
+                                  route?.directions[0].route_long_name ===
+                                    route?.route_short_name
+                                    ? "bg-[#28ab78]"
+                                    : provider !== "rkl" && provider !== "rp"
+                                    ? "bg-pink-500"
+                                    : "bg-[#87CEFA]"
+                                }`}
                               ></div>
                             )}
                           </div>
@@ -571,7 +619,9 @@ export function DrawerMobile({
                                   <Link
                                     key={route?.route_id}
                                     className=" flex items-center"
-                                    to={`/routes/${encodeURIComponent(route?.route_id ?? "")}`}
+                                    to={`/routes/${encodeURIComponent(
+                                      route?.route_id ?? "",
+                                    )}`}
                                     preventScrollReset
                                     onClick={() => setSnap(SNAP_POINTS[0])}
                                   >
@@ -588,7 +638,61 @@ export function DrawerMobile({
                                         {route?.route_name}
                                       </p>
                                       <div
-                                        className={`min-w-12 px-1 h-6 font-semibold flex justify-center items-center text-sm border-2 ${provider === "rkl" && route?.route_code === route?.route_name ? "border-[#28ab78]" : route?.route_id === "B1000" ? "bg-[#115740] border-none" : provider !== "rkl" && provider !== "rp" ? "border-pink-500" : "border-red-500"} rounded-lg text-black dark:text-white`}
+                                        className={`min-w-12 px-1 h-6 font-semibold flex justify-center items-center text-sm border-2 ${
+                                          provider === "rkl" &&
+                                          route?.route_code ===
+                                            route?.route_name
+                                            ? "border-[#28ab78]"
+                                            : route?.route_id === "B1000"
+                                            ? "bg-[#115740] border-none"
+                                            : route?.route_id ===
+                                              "GOKL-01-(GREEN)"
+                                            ? "border-[#28ab78]"
+                                            : route?.route_id ===
+                                              "GOKL-02-(PURPLE)"
+                                            ? "border-[#9b59b6]"
+                                            : route?.route_id ===
+                                              "GOKL-03-(RED)"
+                                            ? "border-[#e74c3c]"
+                                            : route?.route_id ===
+                                              "GOKL-04-(BLUE)"
+                                            ? "border-[#3498db]"
+                                            : route?.route_id ===
+                                              "GOKL-05-(ORANGE)"
+                                            ? "border-[#e67e22]"
+                                            : route?.route_id ===
+                                              "GOKL-06-(PINK)"
+                                            ? "border-[#fd79a8]"
+                                            : route?.route_id ===
+                                              "GOKL-07-(TURQUOISE)"
+                                            ? "border-[#1abc9c]"
+                                            : route?.route_id ===
+                                              "GOKL-08-(MAROON)"
+                                            ? "border-[#800000]"
+                                            : route?.route_id ===
+                                              "GOKL-09-(CHOCOLATE)"
+                                            ? "border-[#8d5524]"
+                                            : route?.route_id ===
+                                              "GOKL-10-(PARROT-GREEN)"
+                                            ? "border-[#8bc34a]"
+                                            : route?.route_id ===
+                                              "GOKL-11-(GREY)"
+                                            ? "border-[#7f8c8d]"
+                                            : route?.route_id ===
+                                              "GOKL-12-(CREAM)"
+                                            ? "border-[#d4ac6e]"
+                                            : route?.route_id ===
+                                              "GOKL-13-(MAGENTA)"
+                                            ? "border-[#d63384]"
+                                            : route?.route_id === "GOKL-14"
+                                            ? "border-[#008080]"
+                                            : route?.route_id === "GOKL-15"
+                                            ? "border-[#1e3799]"
+                                            : provider !== "rkl" &&
+                                              provider !== "rp"
+                                            ? "border-pink-500"
+                                            : "border-red-500"
+                                        } rounded-lg text-black dark:text-white`}
                                       >
                                         {route?.route_code}
                                       </div>

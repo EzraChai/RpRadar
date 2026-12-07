@@ -39,4 +39,16 @@ export type AvlRouteResponse = {
   vehicles: AvlVehicle[];
 };
 
+export type GoklBusInformation = {
+  plateNumber: string;
+  location: { lat: number; lng: number };
+};
+
+export type GoklRouteResponse = {
+  routeName: string;
+  busInformation: GoklBusInformation[];
+};
+
 export const AVL_API = "https://rbgw-wss.rapidbus-it.com/api/avl/route";
+export const GOKL_API =
+  "https://my-gtfs-api.wolfram-7b5.workers.dev/api/gokl";

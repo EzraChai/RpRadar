@@ -111,8 +111,8 @@ import {
   SelectValue,
 } from "./ui/select";
 import { Switch } from "./ui/switch";
-import { pusher, AVL_API } from "@/lib/pusher";
-import type { AvlVehicle } from "@/lib/pusher";
+import { pusher, AVL_API, GOKL_API } from "@/lib/pusher";
+import type { AvlVehicle, GoklRouteResponse } from "@/lib/pusher";
 import { TrafficLayer } from "./TrafficLayer";
 import { deriveVehicleDirectionBuckets } from "@/lib/vehicle-direction-buckets";
 import type { Feature, LineString } from "geojson";
@@ -625,11 +625,40 @@ function App() {
             markerRefs={markerRefs}
             setDirection={setDirection}
             color={
-              provider === "rkl" &&
-              route?.route_short_name === route?.directions[0].route_long_name
+              provider === "rkl" && route?.route_id.startsWith("3")
                 ? "#28ab78"
                 : route?.route_id === "B1000"
                 ? "#115740"
+                : route?.route_id === "GOKL-01-(GREEN)"
+                ? "#28ab78"
+                : route?.route_id === "GOKL-02-(PURPLE)"
+                ? "#9b59b6"
+                : route?.route_id === "GOKL-03-(RED)"
+                ? "#e74c3c"
+                : route?.route_id === "GOKL-04-(BLUE)"
+                ? "#3498db"
+                : route?.route_id === "GOKL-05-(ORANGE)"
+                ? "#e67e22"
+                : route?.route_id === "GOKL-06-(PINK)"
+                ? "#fd79a8"
+                : route?.route_id === "GOKL-07-(TURQUOISE)"
+                ? "#1abc9c"
+                : route?.route_id === "GOKL-08-(MAROON)"
+                ? "#800000"
+                : route?.route_id === "GOKL-09-(CHOCOLATE)"
+                ? "#8d5524"
+                : route?.route_id === "GOKL-10-(PARROT-GREEN)"
+                ? "#8bc34a"
+                : route?.route_id === "GOKL-11-(GREY)"
+                ? "#7f8c8d"
+                : route?.route_id === "GOKL-12-(CREAM)"
+                ? "#d4ac6e"
+                : route?.route_id === "GOKL-13-(MAGENTA)"
+                ? "#d63384"
+                : route?.route_id === "GOKL-14"
+                ? "#008080"
+                : route?.route_id === "GOKL-15"
+                ? "#1e3799"
                 : provider !== "rkl" && provider !== "rp"
                 ? "#e74e9f"
                 : "#78BFF5"
@@ -790,12 +819,40 @@ function App() {
               <div className="flex justify-between items-center gap-4">
                 <div
                   className={`text-2xl font-bold border-2 p-2 ${
-                    provider === "rkl" &&
-                    route.directions[0].route_long_name ===
-                      route.route_short_name
+                    provider === "rkl" && route.route_id.startsWith("3")
                       ? "border-[#28ab78]"
                       : route.route_id === "B1000"
-                      ? "bg-[#115740] border-none"
+                      ? "bg-[#115740] text-white border-none"
+                      : route.route_id === "GOKL-01-(GREEN)"
+                      ? "border-green-400 dark:border-green-600"
+                      : route.route_id === "GOKL-02-(PURPLE)"
+                      ? "border-purple-400 dark:border-purple-600"
+                      : route.route_id === "GOKL-03-(RED)"
+                      ? "border-red-400 dark:border-red-600"
+                      : route.route_id === "GOKL-04-(BLUE)"
+                      ? "border-blue-400 dark:border-blue-600"
+                      : route.route_id === "GOKL-05-(ORANGE)"
+                      ? "border-orange-400 dark:border-orange-600"
+                      : route.route_id === "GOKL-06-(PINK)"
+                      ? "border-pink-400 dark:border-pink-600"
+                      : route.route_id === "GOKL-07-(TURQUOISE)"
+                      ? "border-teal-400 dark:border-teal-600"
+                      : route.route_id === "GOKL-08-(MAROON)"
+                      ? "border-rose-800 dark:border-rose-700"
+                      : route.route_id === "GOKL-09-(CHOCOLATE)"
+                      ? "border-amber-700 dark:border-amber-600"
+                      : route.route_id === "GOKL-10-(PARROT-GREEN)"
+                      ? "border-lime-400 dark:border-lime-600"
+                      : route.route_id === "GOKL-11-(GREY)"
+                      ? "border-gray-400 dark:border-gray-600"
+                      : route.route_id === "GOKL-12-(CREAM)"
+                      ? "border-amber-300 dark:border-amber-500"
+                      : route.route_id === "GOKL-13-(MAGENTA)"
+                      ? "border-fuchsia-400 dark:border-fuchsia-600"
+                      : route.route_id === "GOKL-14"
+                      ? "border-cyan-500 dark:border-cyan-600"
+                      : route.route_id === "GOKL-15"
+                      ? "border-indigo-400 dark:border-indigo-600"
                       : provider !== "rkl" && provider !== "rp"
                       ? "border-pink-500"
                       : "border-red-500"
@@ -812,12 +869,40 @@ function App() {
                 </div>
                 <div
                   className={`text-2xl font-bold border-2 p-2 ${
-                    provider === "rkl" &&
-                    route.directions[0].route_long_name ===
-                      route.route_short_name
+                    provider === "rkl" && route.route_id.startsWith("3")
                       ? "border-[#28ab78]"
                       : route.route_id === "B1000"
-                      ? "bg-[#115740] border-none"
+                      ? "bg-[#115740] text-white border-none"
+                      : route.route_id === "GOKL-01-(GREEN)"
+                      ? "border-green-400 dark:border-green-600"
+                      : route.route_id === "GOKL-02-(PURPLE)"
+                      ? "border-purple-400 dark:border-purple-600"
+                      : route.route_id === "GOKL-03-(RED)"
+                      ? "border-red-400 dark:border-red-600"
+                      : route.route_id === "GOKL-04-(BLUE)"
+                      ? "border-blue-400 dark:border-blue-600"
+                      : route.route_id === "GOKL-05-(ORANGE)"
+                      ? "border-orange-400 dark:border-orange-600"
+                      : route.route_id === "GOKL-06-(PINK)"
+                      ? "border-pink-400 dark:border-pink-600"
+                      : route.route_id === "GOKL-07-(TURQUOISE)"
+                      ? "border-teal-400 dark:border-teal-600"
+                      : route.route_id === "GOKL-08-(MAROON)"
+                      ? "border-rose-800 dark:border-rose-700"
+                      : route.route_id === "GOKL-09-(CHOCOLATE)"
+                      ? "border-amber-700 dark:border-amber-600"
+                      : route.route_id === "GOKL-10-(PARROT-GREEN)"
+                      ? "border-lime-400 dark:border-lime-600"
+                      : route.route_id === "GOKL-11-(GREY)"
+                      ? "border-gray-400 dark:border-gray-600"
+                      : route.route_id === "GOKL-12-(CREAM)"
+                      ? "border-amber-300 dark:border-amber-500"
+                      : route.route_id === "GOKL-13-(MAGENTA)"
+                      ? "border-fuchsia-400 dark:border-fuchsia-600"
+                      : route.route_id === "GOKL-14"
+                      ? "border-cyan-500 dark:border-cyan-600"
+                      : route.route_id === "GOKL-15"
+                      ? "border-indigo-400 dark:border-indigo-600"
                       : provider !== "rkl" && provider !== "rp"
                       ? "border-pink-500"
                       : "border-red-500"
@@ -1107,11 +1192,40 @@ function StopsCard({
         <div className="flex justify-between w-full items-center px-6 pt-6 pb-1">
           <div
             className={`px-2 h-6 font-semibold flex justify-center items-center text-sm border-2 ${
-              provider === "rkl" &&
-              route.directions[0].route_long_name === route.route_short_name
+              provider === "rkl" && route.route_id.startsWith("3")
                 ? "border-[#28ab78]"
                 : route.route_id === "B1000"
-                ? "bg-[#115740] border-none"
+                ? "bg-[#115740] text-white border-none"
+                : route.route_id === "GOKL-01-(GREEN)"
+                ? "border-green-400 dark:border-green-600"
+                : route.route_id === "GOKL-02-(PURPLE)"
+                ? "border-purple-400 dark:border-purple-600"
+                : route.route_id === "GOKL-03-(RED)"
+                ? "border-red-400 dark:border-red-600"
+                : route.route_id === "GOKL-04-(BLUE)"
+                ? "border-blue-400 dark:border-blue-600"
+                : route.route_id === "GOKL-05-(ORANGE)"
+                ? "border-orange-400 dark:border-orange-600"
+                : route.route_id === "GOKL-06-(PINK)"
+                ? "border-pink-400 dark:border-pink-600"
+                : route.route_id === "GOKL-07-(TURQUOISE)"
+                ? "border-teal-400 dark:border-teal-600"
+                : route.route_id === "GOKL-08-(MAROON)"
+                ? "border-rose-800 dark:border-rose-700"
+                : route.route_id === "GOKL-09-(CHOCOLATE)"
+                ? "border-amber-700 dark:border-amber-600"
+                : route.route_id === "GOKL-10-(PARROT-GREEN)"
+                ? "border-lime-400 dark:border-lime-600"
+                : route.route_id === "GOKL-11-(GREY)"
+                ? "border-gray-400 dark:border-gray-600"
+                : route.route_id === "GOKL-12-(CREAM)"
+                ? "border-amber-300 dark:border-amber-500"
+                : route.route_id === "GOKL-13-(MAGENTA)"
+                ? "border-fuchsia-400 dark:border-fuchsia-600"
+                : route.route_id === "GOKL-14"
+                ? "border-cyan-500 dark:border-cyan-600"
+                : route.route_id === "GOKL-15"
+                ? "border-indigo-400 dark:border-indigo-600"
                 : provider !== "rkl" && provider !== "rp"
                 ? "border-[#e74e9f]"
                 : "border-red-500"
@@ -1196,12 +1310,40 @@ function StopsCard({
               <div className="flex w-3 flex-col items-center mr-1">
                 <div
                   className={`w-3 h-3 absolute rounded-full ${
-                    provider === "rkl" &&
-                    route.directions[0].route_long_name ===
-                      route.route_short_name
+                    provider === "rkl" && route.route_id.startsWith("3")
                       ? "bg-[#219166]"
                       : route.route_id === "B1000"
                       ? "bg-[#115740]"
+                      : route.route_id === "GOKL-01-(GREEN)"
+                      ? "bg-green-400"
+                      : route.route_id === "GOKL-02-(PURPLE)"
+                      ? "bg-purple-400"
+                      : route.route_id === "GOKL-03-(RED)"
+                      ? "bg-red-400"
+                      : route.route_id === "GOKL-04-(BLUE)"
+                      ? "bg-blue-400"
+                      : route.route_id === "GOKL-05-(ORANGE)"
+                      ? "bg-orange-400"
+                      : route.route_id === "GOKL-06-(PINK)"
+                      ? "bg-pink-400"
+                      : route.route_id === "GOKL-07-(TURQUOISE)"
+                      ? "bg-teal-400"
+                      : route.route_id === "GOKL-08-(MAROON)"
+                      ? "bg-rose-800"
+                      : route.route_id === "GOKL-09-(CHOCOLATE)"
+                      ? "bg-amber-700"
+                      : route.route_id === "GOKL-10-(PARROT-GREEN)"
+                      ? "bg-lime-400"
+                      : route.route_id === "GOKL-11-(GREY)"
+                      ? "bg-gray-400"
+                      : route.route_id === "GOKL-12-(CREAM)"
+                      ? "bg-amber-300"
+                      : route.route_id === "GOKL-13-(MAGENTA)"
+                      ? "bg-fuchsia-400"
+                      : route.route_id === "GOKL-14"
+                      ? "bg-cyan-500"
+                      : route.route_id === "GOKL-15"
+                      ? "bg-indigo-400"
                       : provider !== "rkl" && provider !== "rp"
                       ? "bg-pink-400"
                       : "bg-[#78BFF5]"
@@ -1214,12 +1356,40 @@ function StopsCard({
                     1 && (
                   <div
                     className={`h-full w-1 ${
-                      provider === "rkl" &&
-                      route.directions[0].route_long_name ===
-                        route.route_short_name
+                      provider === "rkl" && route.route_id.startsWith("3")
                         ? "bg-[#219166]"
                         : route.route_id === "B1000"
                         ? "bg-[#115740]"
+                        : route.route_id === "GOKL-01-(GREEN)"
+                        ? "bg-green-400 dark:bg-green-500"
+                        : route.route_id === "GOKL-02-(PURPLE)"
+                        ? "bg-purple-400 dark:bg-purple-500"
+                        : route.route_id === "GOKL-03-(RED)"
+                        ? "bg-red-400 dark:bg-red-500"
+                        : route.route_id === "GOKL-04-(BLUE)"
+                        ? "bg-blue-400 dark:bg-blue-500"
+                        : route.route_id === "GOKL-05-(ORANGE)"
+                        ? "bg-orange-400 dark:bg-orange-500"
+                        : route.route_id === "GOKL-06-(PINK)"
+                        ? "bg-pink-400 dark:bg-pink-500"
+                        : route.route_id === "GOKL-07-(TURQUOISE)"
+                        ? "bg-teal-400 dark:bg-teal-500"
+                        : route.route_id === "GOKL-08-(MAROON)"
+                        ? "bg-rose-800 dark:bg-rose-700"
+                        : route.route_id === "GOKL-09-(CHOCOLATE)"
+                        ? "bg-amber-700 dark:bg-amber-600"
+                        : route.route_id === "GOKL-10-(PARROT-GREEN)"
+                        ? "bg-lime-400 dark:bg-lime-500"
+                        : route.route_id === "GOKL-11-(GREY)"
+                        ? "bg-gray-400 dark:bg-gray-500"
+                        : route.route_id === "GOKL-12-(CREAM)"
+                        ? "bg-amber-300 dark:bg-amber-400"
+                        : route.route_id === "GOKL-13-(MAGENTA)"
+                        ? "bg-fuchsia-400 dark:bg-fuchsia-500"
+                        : route.route_id === "GOKL-14"
+                        ? "bg-cyan-500 dark:bg-cyan-600"
+                        : route.route_id === "GOKL-15"
+                        ? "bg-indigo-400 dark:bg-indigo-500"
                         : provider !== "rkl" && provider !== "rp"
                         ? "bg-pink-400"
                         : "bg-[#87CEFA]"
@@ -1618,6 +1788,20 @@ const ICON_CACHE: Record<string, { left: DivIcon; right: DivIcon }> = {
       iconAnchor: [50, 50],
     }),
   },
+  gokl: {
+    left: divIcon({
+      className: "",
+      html: `<img src="/gokl-bus2.webp" style="width:100px;height:100px;transform-origin:center center;display:block;will-change:transform;" />`,
+      iconSize: [24, 24],
+      iconAnchor: [50, 50],
+    }),
+    right: divIcon({
+      className: "",
+      html: `<img src="/gokl-bus.webp" style="width:100px;height:100px;transform-origin:center center;display:block;will-change:transform;" />`,
+      iconSize: [24, 24],
+      iconAnchor: [50, 50],
+    }),
+  },
 };
 
 function getCachedBusIcon(
@@ -1628,6 +1812,7 @@ function getCachedBusIcon(
   const side = bearingDeg <= 0 || bearingDeg > 180 ? "left" : "right";
   if (provider === "rp") return ICON_CACHE.rp[side];
   if (provider === "rkl") {
+    if (routeId?.startsWith("GOKL")) return ICON_CACHE.gokl[side];
     return routeId?.startsWith("3")
       ? ICON_CACHE.mrt[side]
       : ICON_CACHE.rkl[side];
@@ -2152,9 +2337,10 @@ const SingleVehicleItem = memo(function SingleVehicleItem({
               ? vehicle.trip?.routeId?.replace(".", "")
               : route?.route_short_name}
           </p>
-          {(provider === "rp" || provider === "rkl") && (
-            <p>Speed: {vehicle.position?.speed?.toFixed(0)}km/h</p>
-          )}
+          {(provider === "rp" || provider === "rkl") &&
+            typeof vehicle.position?.speed === "number" && (
+              <p>Speed: {vehicle.position?.speed?.toFixed(0)}km/h</p>
+            )}
           {departureTime && <p>Departure: {departureTime.substring(0, 5)}</p>}
           {provider === "rp" &&
             vehicle.trip?.routeId === "T310" &&
@@ -2319,6 +2505,76 @@ export function VehiclesMarker({
     // Abort in-flight requests when the route changes so a stale response
     // can never repopulate vehicles for the newly selected route.
     const abortController = new AbortController();
+
+    // GOKL city-loop routes are not covered by the AVL feed; poll the GTFS
+    // API for them every 15 seconds instead.
+    if (provider === "rkl" && route.route_id.startsWith("GOKL")) {
+      function fetchGokl() {
+        fetch(`${GOKL_API}/${routeId}`, {
+          signal: abortController.signal,
+        })
+          .then((res) => res.json())
+          .then((data: GoklRouteResponse) => {
+            if (abortController.signal.aborted) return;
+            setVehicles(() => {
+              const updated = new Map<string, IVehiclePosition>();
+              for (const bus of data.busInformation ?? []) {
+                if (
+                  typeof bus.location?.lat !== "number" ||
+                  typeof bus.location?.lng !== "number"
+                ) {
+                  continue;
+                }
+                updated.set(bus.plateNumber, {
+                  trip: {
+                    routeId: routeId,
+                    directionId: 0,
+                  },
+                  vehicle: {
+                    id: bus.plateNumber,
+                    label: bus.plateNumber,
+                    licensePlate: bus.plateNumber,
+                  },
+                  position: {
+                    latitude: bus.location.lat,
+                    longitude: bus.location.lng,
+                  },
+                });
+              }
+              return updated;
+            });
+          })
+          .catch(() => {});
+      }
+
+      fetchGokl();
+      fetchRef.current = fetchGokl;
+      if (timerRef.current !== null) {
+        window.clearInterval(timerRef.current);
+      }
+      timerRef.current = window.setInterval(fetchGokl, 15000);
+
+      function handleGoklVisibilityChange() {
+        if (document.visibilityState === "visible") {
+          fetchRef.current?.();
+        }
+      }
+      document.addEventListener("visibilitychange", handleGoklVisibilityChange);
+
+      return () => {
+        abortController.abort();
+        if (timerRef.current !== null) {
+          window.clearInterval(timerRef.current);
+          timerRef.current = null;
+        }
+        document.removeEventListener(
+          "visibilitychange",
+          handleGoklVisibilityChange,
+        );
+        fetchRef.current = null;
+        setVehicles(new Map());
+      };
+    }
 
     function fetchAvl() {
       fetch(`${AVL_API}/${routeId}`, {

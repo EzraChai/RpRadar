@@ -225,13 +225,53 @@ export function AppSidebar({
                     <Link
                       key={route?.route_id}
                       className=" flex items-center gap-2"
-                      to={`/routes/${encodeURIComponent(route?.route_id ?? "")}`}
+                      to={`/routes/${encodeURIComponent(
+                        route?.route_id ?? "",
+                      )}`}
                       preventScrollReset
                     >
                       <Button
                         variant={"ghost"}
                         key={route?.route_id}
-                        className={`text-[10px] cursor-pointer flex justify-center items-center font-bold border-[1.7px] w-9 h-5 py-1 px-1  ${provider === "rkl" && route?.route_code === route?.route_name ? "border-[#28ab78]" : route?.route_id === "B1000" ? "bg-[#115740] border-none" : provider !== "rkl" && provider !== "rp" ? "border-pink-500" : "border-red-500"}  rounded-xl`}
+                        className={`text-[10px] cursor-pointer flex justify-center items-center font-bold border-[1.7px] w-9 h-5 py-1 px-1  ${
+                          provider === "rkl" && route?.route_id.startsWith("3")
+                            ? "border-[#28ab78]"
+                            : route?.route_id === "B1000"
+                            ? "bg-[#115740] border-none"
+                            : route?.route_id === "GOKL-01-(GREEN)"
+                            ? "border-green-400 dark:border-green-600"
+                            : route?.route_id === "GOKL-02-(PURPLE)"
+                            ? "border-purple-400 dark:border-purple-600"
+                            : route?.route_id === "GOKL-03-(RED)"
+                            ? "border-red-400 dark:border-red-600"
+                            : route?.route_id === "GOKL-04-(BLUE)"
+                            ? "border-blue-400 dark:border-blue-600"
+                            : route?.route_id === "GOKL-05-(ORANGE)"
+                            ? "border-orange-400 dark:border-orange-600"
+                            : route?.route_id === "GOKL-06-(PINK)"
+                            ? "border-pink-400 dark:border-pink-600"
+                            : route?.route_id === "GOKL-07-(TURQUOISE)"
+                            ? "border-teal-400 dark:border-teal-600"
+                            : route?.route_id === "GOKL-08-(MAROON)"
+                            ? "border-rose-800 dark:border-rose-700"
+                            : route?.route_id === "GOKL-09-(CHOCOLATE)"
+                            ? "border-amber-700 dark:border-amber-600"
+                            : route?.route_id === "GOKL-10-(PARROT-GREEN)"
+                            ? "border-lime-400 dark:border-lime-600"
+                            : route?.route_id === "GOKL-11-(GREY)"
+                            ? "border-gray-400 dark:border-gray-600"
+                            : route?.route_id === "GOKL-12-(CREAM)"
+                            ? "border-amber-300 dark:border-amber-500"
+                            : route?.route_id === "GOKL-13-(MAGENTA)"
+                            ? "border-fuchsia-400 dark:border-fuchsia-600"
+                            : route?.route_id === "GOKL-14"
+                            ? "border-cyan-500 dark:border-cyan-600"
+                            : route?.route_id === "GOKL-15"
+                            ? "border-indigo-400 dark:border-indigo-600"
+                            : provider !== "rkl" && provider !== "rp"
+                            ? "border-pink-500"
+                            : "border-red-500"
+                        }  rounded-xl`}
                       >
                         <p className="text-black dark:text-white truncate">
                           {route?.route_code}
@@ -444,8 +484,8 @@ function SearchSideBar({
         (routes as any).features.length
           ? (routes as any).features.map((f: any) => f.properties)
           : Array.isArray(routes)
-            ? (routes as any)
-            : [];
+          ? (routes as any)
+          : [];
       const results = list.filter(
         (bus: any) =>
           bus.route_code.toLowerCase().includes(term) ||
@@ -641,7 +681,9 @@ export function StopCard({
         {stop.routes.map((route) => (
           <NavLink
             key={route.route_id}
-            to={`/routes/${encodeURIComponent(route.route_id)}?stopId=${encodeURIComponent(stop.stop_id)}`}
+            to={`/routes/${encodeURIComponent(
+              route.route_id,
+            )}?stopId=${encodeURIComponent(stop.stop_id)}`}
             onPointerDownCapture={(e) => e.stopPropagation()}
             onClick={() => {
               if (document.activeElement instanceof HTMLElement) {
@@ -655,7 +697,45 @@ export function StopCard({
             <div
               title={route.route_name}
               className={`min-w-10 px-1.5 h-6 font-semibold flex justify-center items-center text-xs border-2
-                ${route.route_code === route.route_name ? "border-[#28ab78]" : route.route_id === "B1000" ? "bg-[#115740] border-none" : provider !== "rp" && provider !== "rkl" ? "border-pink-400" : "border-red-500"}
+                ${
+                  route.route_id.startsWith("3")
+                    ? "border-[#28ab78]"
+                    : route.route_id === "B1000"
+                    ? "bg-[#115740] border-none"
+                    : route.route_id === "GOKL-01-(GREEN)"
+                    ? "border-green-400 dark:border-green-600"
+                    : route.route_id === "GOKL-02-(PURPLE)"
+                    ? "border-purple-400 dark:border-purple-600"
+                    : route.route_id === "GOKL-03-(RED)"
+                    ? "border-red-400 dark:border-red-600"
+                    : route.route_id === "GOKL-04-(BLUE)"
+                    ? "border-blue-400 dark:border-blue-600"
+                    : route.route_id === "GOKL-05-(ORANGE)"
+                    ? "border-orange-400 dark:border-orange-600"
+                    : route.route_id === "GOKL-06-(PINK)"
+                    ? "border-pink-400 dark:border-pink-600"
+                    : route.route_id === "GOKL-07-(TURQUOISE)"
+                    ? "border-teal-400 dark:border-teal-600"
+                    : route.route_id === "GOKL-08-(MAROON)"
+                    ? "border-rose-800 dark:border-rose-700"
+                    : route.route_id === "GOKL-09-(CHOCOLATE)"
+                    ? "border-amber-700 dark:border-amber-600"
+                    : route.route_id === "GOKL-10-(PARROT-GREEN)"
+                    ? "border-lime-400 dark:border-lime-600"
+                    : route.route_id === "GOKL-11-(GREY)"
+                    ? "border-gray-400 dark:border-gray-600"
+                    : route.route_id === "GOKL-12-(CREAM)"
+                    ? "border-amber-300 dark:border-amber-500"
+                    : route.route_id === "GOKL-13-(MAGENTA)"
+                    ? "border-fuchsia-400 dark:border-fuchsia-600"
+                    : route.route_id === "GOKL-14"
+                    ? "border-cyan-500 dark:border-cyan-600"
+                    : route.route_id === "GOKL-15"
+                    ? "border-indigo-400 dark:border-indigo-600"
+                    : provider !== "rp" && provider !== "rkl"
+                    ? "border-pink-400"
+                    : "border-red-500"
+                }
                 rounded-lg text-black dark:text-white hover:opacity-70 transition-opacity cursor-pointer`}
             >
               {route.route_code}
@@ -676,7 +756,7 @@ export function RouteCard({
   provider,
 }: {
   line: {
-    route_id: string | number;
+    route_id: string;
     route_code?: string;
     route_name?: string;
     shape_ids?: string[];
@@ -713,7 +793,45 @@ export function RouteCard({
           {line.route_name ?? ""}
         </p>
         <div
-          className={`min-w-12 px-1 h-6 font-semibold flex justify-center items-center text-sm border-2 ${line.route_code === line.route_name ? "border-[#28ab78]" : line.route_id === "B1000" ? "bg-[#115740] border-none" : provider !== "rp" && provider !== "rkl" ? "border-pink-400" : "border-red-500"} rounded-lg text-black dark:text-white`}
+          className={`min-w-12 px-2 h-6 font-semibold flex justify-center items-center text-sm border-2 ${
+            line.route_id.startsWith("3")
+              ? "border-[#28ab78]"
+              : line.route_id === "B1000"
+              ? "bg-[#115740] border-none"
+              : line.route_id === "GOKL-01-(GREEN)"
+              ? "border-green-400 dark:border-green-600"
+              : line.route_id === "GOKL-02-(PURPLE)"
+              ? "border-purple-400 dark:border-purple-600"
+              : line.route_id === "GOKL-03-(RED)"
+              ? "border-red-400 dark:border-red-600"
+              : line.route_id === "GOKL-04-(BLUE)"
+              ? "border-blue-400 dark:border-blue-600"
+              : line.route_id === "GOKL-05-(ORANGE)"
+              ? "border-orange-400 dark:border-orange-600"
+              : line.route_id === "GOKL-06-(PINK)"
+              ? "border-pink-400 dark:border-pink-600"
+              : line.route_id === "GOKL-07-(TURQUOISE)"
+              ? "border-teal-400 dark:border-teal-600"
+              : line.route_id === "GOKL-08-(MAROON)"
+              ? "border-rose-800 dark:border-rose-700"
+              : line.route_id === "GOKL-09-(CHOCOLATE)"
+              ? "border-amber-700 dark:border-amber-600"
+              : line.route_id === "GOKL-10-(PARROT-GREEN)"
+              ? "border-lime-400 dark:border-lime-600"
+              : line.route_id === "GOKL-11-(GREY)"
+              ? "border-gray-400 dark:border-gray-600"
+              : line.route_id === "GOKL-12-(CREAM)"
+              ? "border-amber-300 dark:border-amber-500"
+              : line.route_id === "GOKL-13-(MAGENTA)"
+              ? "border-fuchsia-400 dark:border-fuchsia-600"
+              : line.route_id === "GOKL-14"
+              ? "border-cyan-500 dark:border-cyan-600"
+              : line.route_id === "GOKL-15"
+              ? "border-indigo-400 dark:border-indigo-600"
+              : provider !== "rp" && provider !== "rkl"
+              ? "border-pink-400"
+              : "border-red-500"
+          } rounded-lg text-black dark:text-white`}
         >
           {line.route_code ?? ""}
         </div>

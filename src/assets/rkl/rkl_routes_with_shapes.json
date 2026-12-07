@@ -736,5 +736,95 @@
     "route_code": "SUNWAY LINE",
     "route_name": "BRT USJ 7 - BRT Setia Jaya",
     "shape_ids": ["shp_BRT_0", "shp_BRT_1"]
+  },
+  {
+    "route_id": "GOKL-01-(GREEN)",
+    "route_code": "GOKL 01",
+    "route_name": "KLCC - Bukit Bintang",
+    "shape_ids": ["shp_GOKL_1"]
+  },
+  {
+    "route_id": "GOKL-02-(PURPLE)",
+    "route_code": "GOKL 02",
+    "route_name": "Pasar Seni - Bukit Bintang",
+    "shape_ids": ["shp_GOKL_2"]
+  },
+  {
+    "route_id": "GOKL-03-(RED)",
+    "route_code": "GOKL 03",
+    "route_name": "Titiwangsa - KL Sentral",
+    "shape_ids": ["shp_GOKL_3"]
+  },
+  {
+    "route_id": "GOKL-04-(BLUE)",
+    "route_code": "GOKL 04",
+    "route_name": "Titiwangsa - Wisma Cosway",
+    "shape_ids": ["shp_GOKL_4"]
+  },
+  {
+    "route_id": "GOKL-05-(ORANGE)",
+    "route_code": "GOKL 05",
+    "route_name": "Titiwangsa - MINDEF",
+    "shape_ids": ["shp_GOKL_5"]
+  },
+  {
+    "route_id": "GOKL-06-(PINK)",
+    "route_code": "GOKL 06",
+    "route_name": "PPR Pantai Ria - LRT Universiti",
+    "shape_ids": ["shp_GOKL_6"]
+  },
+  {
+    "route_id": "GOKL-07-(TURQUOISE)",
+    "route_code": "GOKL 07",
+    "route_name": "LRT Dato' Keramat - Kelumpuk Bambu",
+    "shape_ids": ["shp_GOKL_7"]
+  },
+  {
+    "route_id": "GOKL-08-(MAROON)",
+    "route_code": "GOKL 08",
+    "route_name": "KTM / MRT Kampung Batu - Chow Kit",
+    "shape_ids": ["shp_GOKL_8"]
+  },
+  {
+    "route_id": "GOKL-09-(CHOCOLATE)",
+    "route_code": "GOKL 09",
+    "route_name": "LRT Sri Rampai - Seksyen 10 Wangsa Maju",
+    "shape_ids": ["shp_GOKL_9"]
+  },
+  {
+    "route_id": "GOKL-10-(PARROT-GREEN)",
+    "route_code": "GOKL 10",
+    "route_name": "Terminal Maluri - Bandar Sri Permaisuri",
+    "shape_ids": ["shp_GOKL_10"]
+  },
+  {
+    "route_id": "GOKL-11-(GREY)",
+    "route_code": "GOKL 11",
+    "route_name": "MRT Maluri - Bandar Tun Razak",
+    "shape_ids": ["shp_GOKL_11"]
+  },
+  {
+    "route_id": "GOKL-12-(CREAM)",
+    "route_code": "GOKL 12",
+    "route_name": "Taman Fadason - MRT Sri Delima",
+    "shape_ids": ["shp_GOKL_12"]
+  },
+  {
+    "route_id": "GOKL-13-(MAGENTA)",
+    "route_code": "GOKL 13",
+    "route_name": "MRT Jinjang - MATRADE",
+    "shape_ids": ["shp_GOKL_13"]
+  },
+  {
+    "route_id": "GOKL-14",
+    "route_code": "GOKL 14",
+    "route_name": "LRT Muhibbah - PPR Pinggiran Bukit Jalil",
+    "shape_ids": ["shp_GOKL_14"]
+  },
+  {
+    "route_id": "GOKL-15",
+    "route_code": "GOKL 15",
+    "route_name": "Alam Damai - HUKM",
+    "shape_ids": ["shp_GOKL_15"]
   }
 ]

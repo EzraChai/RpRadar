@@ -36617,5 +36617,2858 @@
         ]
       }
     ]
+  },
+  {
+    "route_id": "GOKL-01-(GREEN)",
+    "route_short_name": "GOKL 01",
+    "directions": [
+      {
+        "direction_id": 0,
+        "shape_id": "shp_GOKL_1",
+        "route_long_name": "KLCC - Bukit Bintang",
+        "stops": [
+          {
+            "stop_id": "1001518",
+            "stop_name": "KLCC",
+            "lat": 3.158944,
+            "lon": 101.712277
+          },
+          {
+            "stop_id": "1008252",
+            "stop_name": "WISMA BSN",
+            "lat": 3.158509,
+            "lon": 101.708748
+          },
+          {
+            "stop_id": "1007528",
+            "stop_name": "MATIC",
+            "lat": 3.157565,
+            "lon": 101.706985
+          },
+          {
+            "stop_id": "1008253",
+            "stop_name": "HOTEL RENAISSANCE",
+            "lat": 3.156788,
+            "lon": 101.70555
+          },
+          {
+            "stop_id": "1000901",
+            "stop_name": "HOTEL CONCORDE",
+            "lat": 3.155087,
+            "lon": 101.706326
+          },
+          {
+            "stop_id": "1007526",
+            "stop_name": "LIFE CENTRE",
+            "lat": 3.153375,
+            "lon": 101.708386
+          },
+          {
+            "stop_id": "1004239",
+            "stop_name": "WISMA COSWAY",
+            "lat": 3.150285,
+            "lon": 101.711588
+          },
+          {
+            "stop_id": "1001152",
+            "stop_name": "PAVILLION",
+            "lat": 3.148019,
+            "lon": 101.713394
+          },
+          {
+            "stop_id": "1000958",
+            "stop_name": "BUKIT BINTANG",
+            "lat": 3.147875,
+            "lon": 101.710939
+          },
+          {
+            "stop_id": "1002002",
+            "stop_name": "STESEN MONOREL RAJA CHULAN",
+            "lat": 3.151157,
+            "lon": 101.710268
+          },
+          {
+            "stop_id": "1007527",
+            "stop_name": "WISMA ROHAS PERKASA",
+            "lat": 3.154908,
+            "lon": 101.708468
+          },
+          {
+            "stop_id": "1000998",
+            "stop_name": "HOTEL GRAND HYATT",
+            "lat": 3.153818,
+            "lon": 101.711678
+          },
+          {
+            "stop_id": "1000649",
+            "stop_name": "EXXON MOBIL",
+            "lat": 3.153754,
+            "lon": 101.715767
+          },
+          {
+            "stop_id": "1000492",
+            "stop_name": "CITIBANK",
+            "lat": 3.160335,
+            "lon": 101.71731
+          },
+          {
+            "stop_id": "1002014",
+            "stop_name": "WISMA ATLAN",
+            "lat": 3.160012,
+            "lon": 101.715825
+          },
+          {
+            "stop_id": "1001518_2",
+            "stop_name": "KLCC",
+            "lat": 3.158888,
+            "lon": 101.712456
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "route_id": "GOKL-07-(TURQUOISE)",
+    "route_short_name": "GOKL 07",
+    "directions": [
+      {
+        "direction_id": 0,
+        "shape_id": "shp_GOKL_7",
+        "route_long_name": "LRT Dato' Keramat - Kelumpuk Bambu",
+        "stops": [
+          {
+            "stop_id": "1001800",
+            "stop_name": "SETESEN LRT DATO' KERAMAT",
+            "lat": 3.165154037,
+            "lon": 101.7316027
+          },
+          {
+            "stop_id": "1002279",
+            "stop_name": "KUATERS JUPEM",
+            "lat": 3.166522,
+            "lon": 101.730647
+          },
+          {
+            "stop_id": "1001778",
+            "stop_name": "TAMAN DATUK KERAMAT (UTARA)",
+            "lat": 3.167131,
+            "lon": 101.732241
+          },
+          {
+            "stop_id": "1000577",
+            "stop_name": "TAMAN TASIK KERAMAT",
+            "lat": 3.167446,
+            "lon": 101.734055
+          },
+          {
+            "stop_id": "1001821",
+            "stop_name": "KAMPUNG WARISAN",
+            "lat": 3.175703,
+            "lon": 101.73538
+          },
+          {
+            "stop_id": "1001340",
+            "stop_name": "SK SETIAWANGSA (BARAT)",
+            "lat": 3.180003,
+            "lon": 101.740433
+          },
+          {
+            "stop_id": "1000131",
+            "stop_name": "APARTMENT MAHSURI",
+            "lat": 3.181203,
+            "lon": 101.742843
+          },
+          {
+            "stop_id": "1003172",
+            "stop_name": "APARTMENT SRI AYU",
+            "lat": 3.179078,
+            "lon": 101.745521
+          },
+          {
+            "stop_id": "1003790",
+            "stop_name": "KELUMPUK KEMUNTING",
+            "lat": 3.178586,
+            "lon": 101.746908
+          },
+          {
+            "stop_id": "1003722",
+            "stop_name": "SURAU AL SYAKIRIN",
+            "lat": 3.178864,
+            "lon": 101.74842
+          },
+          {
+            "stop_id": "1001384",
+            "stop_name": "KELUMPUK BAMBU",
+            "lat": 3.179985,
+            "lon": 101.748098
+          },
+          {
+            "stop_id": "1000469",
+            "stop_name": "KELUMPUK CEMPAKA",
+            "lat": 3.182345,
+            "lon": 101.748666
+          },
+          {
+            "stop_id": "1001401",
+            "stop_name": "KELUMPUK KENANGA",
+            "lat": 3.1836,
+            "lon": 101.749002
+          },
+          {
+            "stop_id": "1001386",
+            "stop_name": "KELUMPUK BUNGA RAYA",
+            "lat": 3.183623,
+            "lon": 101.751539
+          },
+          {
+            "stop_id": "TUR-0001",
+            "stop_name": "KELUMPUK DAHLIA",
+            "lat": 3.183161,
+            "lon": 101.753317
+          },
+          {
+            "stop_id": "1001391",
+            "stop_name": "KELUMPUK CEMPERLING",
+            "lat": 3.182701,
+            "lon": 101.754874
+          },
+          {
+            "stop_id": "1001204",
+            "stop_name": "AEON AU2",
+            "lat": 3.178347,
+            "lon": 101.750291
+          },
+          {
+            "stop_id": "1002125",
+            "stop_name": "PANGSAPURI ATM",
+            "lat": 3.177301,
+            "lon": 101.745081
+          },
+          {
+            "stop_id": "1002490",
+            "stop_name": "PUSAT PERNIAGAAN SETIAWANGSA",
+            "lat": 3.177372,
+            "lon": 101.742846
+          },
+          {
+            "stop_id": "1002214",
+            "stop_name": "MASJID MUADZ JABAL (OPP)",
+            "lat": 3.177551555,
+            "lon": 101.7384198
+          },
+          {
+            "stop_id": "1001822",
+            "stop_name": "STESEN LRT SETIAWANGSA",
+            "lat": 3.175839,
+            "lon": 101.735726
+          },
+          {
+            "stop_id": "1001800-2",
+            "stop_name": "STESEN LRT DATO' KERAMAT",
+            "lat": 3.165243,
+            "lon": 101.731821
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "route_id": "GOKL-08-(MAROON)",
+    "route_short_name": "GOKL 08",
+    "directions": [
+      {
+        "direction_id": 0,
+        "shape_id": "shp_GOKL_8",
+        "route_long_name": "MRT/KTM Kampung Batu - Chow Kit",
+        "stops": [
+          {
+            "stop_id": "1008365",
+            "stop_name": "MRT / KTM KAMPUNG BATU",
+            "lat": 3.205661,
+            "lon": 101.675909
+          },
+          {
+            "stop_id": "1008363",
+            "stop_name": "SMK TIARA PERMAI",
+            "lat": 3.209215,
+            "lon": 101.674739
+          },
+          {
+            "stop_id": "1001633",
+            "stop_name": "PPR PEKAN BATU",
+            "lat": 3.202915,
+            "lon": 101.672989
+          },
+          {
+            "stop_id": "1002612",
+            "stop_name": "PPR KG BATU MUDA (OPP)",
+            "lat": 3.20815,
+            "lon": 101.680543
+          },
+          {
+            "stop_id": "1008367",
+            "stop_name": "KLINIK KESIHATAN TAMAN BATU MUDA",
+            "lat": 3.210582,
+            "lon": 101.683644
+          },
+          {
+            "stop_id": "1008370",
+            "stop_name": "SMK BATU MUDA",
+            "lat": 3.21032,
+            "lon": 101.688531
+          },
+          {
+            "stop_id": "1008188",
+            "stop_name": "MAXIM CITYLIGHTS",
+            "lat": 3.207722,
+            "lon": 101.689573
+          },
+          {
+            "stop_id": "1008374",
+            "stop_name": "ONE MAXIM",
+            "lat": 3.203921,
+            "lon": 101.689329
+          },
+          {
+            "stop_id": "1003625",
+            "stop_name": "SJKC PENG MING",
+            "lat": 3.196503,
+            "lon": 101.690922
+          },
+          {
+            "stop_id": "1000638",
+            "stop_name": "SIMPANG DATO SENU",
+            "lat": 3.194952,
+            "lon": 101.690968
+          },
+          {
+            "stop_id": "1000770",
+            "stop_name": "MASJID AL-HIDAYAH",
+            "lat": 3.192774,
+            "lon": 101.690872
+          },
+          {
+            "stop_id": "1002171",
+            "stop_name": "PANGSAPURI SENTUL UTARA",
+            "lat": 3.190442,
+            "lon": 101.691199
+          },
+          {
+            "stop_id": "1008383",
+            "stop_name": "PASAR SENTUL (OPP)",
+            "lat": 3.18801,
+            "lon": 101.691409
+          },
+          {
+            "stop_id": "1003168",
+            "stop_name": "SENTUL BOULEVARD (UTARA)",
+            "lat": 3.185901,
+            "lon": 101.692378
+          },
+          {
+            "stop_id": "M100001",
+            "stop_name": "SK CONVENT SENTUL 1",
+            "lat": 3.184876,
+            "lon": 101.693756
+          },
+          {
+            "stop_id": "1003169",
+            "stop_name": "FENNEL",
+            "lat": 3.183679,
+            "lon": 101.694113
+          },
+          {
+            "stop_id": "1008377",
+            "stop_name": "D6 SENTUL",
+            "lat": 3.180751,
+            "lon": 101.692402
+          },
+          {
+            "stop_id": "1000573",
+            "stop_name": "SJKC SENTUL",
+            "lat": 3.179887,
+            "lon": 101.692477
+          },
+          {
+            "stop_id": "1001817",
+            "stop_name": "STESEN LRT SENTUL",
+            "lat": 3.178584,
+            "lon": 101.695577
+          },
+          {
+            "stop_id": "1002015",
+            "stop_name": "MENARA ORKID / UTC SENTUL",
+            "lat": 3.180484,
+            "lon": 101.69654
+          },
+          {
+            "stop_id": "1008384",
+            "stop_name": "MASJID AMRU IBNI AL’AS",
+            "lat": 3.179739,
+            "lon": 101.69811
+          },
+          {
+            "stop_id": "1001894",
+            "stop_name": "MAKPEM",
+            "lat": 3.178243,
+            "lon": 101.697951
+          },
+          {
+            "stop_id": "GOKL08-001",
+            "stop_name": "PPR SERI TERENGGANU",
+            "lat": 3.175102,
+            "lon": 101.693141
+          },
+          {
+            "stop_id": "GOKL08-002",
+            "stop_name": "IPD SENTUL (OPP)",
+            "lat": 3.173521,
+            "lon": 101.692036
+          },
+          {
+            "stop_id": "GOKL08-003",
+            "stop_name": "PERKIM (OPP)",
+            "lat": 3.171227,
+            "lon": 101.693478
+          },
+          {
+            "stop_id": "1000514",
+            "stop_name": "HOSPITAL DAMAI",
+            "lat": 3.169911,
+            "lon": 101.69516
+          },
+          {
+            "stop_id": "GOKL08-004",
+            "stop_name": "SHELL SULTAN AZLAN SHAH",
+            "lat": 3.168559,
+            "lon": 101.696989
+          },
+          {
+            "stop_id": "1000477",
+            "stop_name": "STN MONOREL CHOW KIT",
+            "lat": 3.167476,
+            "lon": 101.698188
+          },
+          {
+            "stop_id": "1000403",
+            "stop_name": "PASAR CHAW KIT",
+            "lat": 3.164875,
+            "lon": 101.698341
+          },
+          {
+            "stop_id": "1002694",
+            "stop_name": "TIONG NAM",
+            "lat": 3.165109,
+            "lon": 101.696206
+          },
+          {
+            "stop_id": "GOKL08-005",
+            "stop_name": "CHOW KIT (UTARA)",
+            "lat": 3.167417,
+            "lon": 101.69633
+          },
+          {
+            "stop_id": "GOKL08-006",
+            "stop_name": "HOSPITAL DAMAI (OPP)",
+            "lat": 3.169292,
+            "lon": 101.695723
+          },
+          {
+            "stop_id": "GOKL08-007",
+            "stop_name": "PERKIM/ PUSRAWI",
+            "lat": 3.170973,
+            "lon": 101.69356
+          },
+          {
+            "stop_id": "GOKL08-008",
+            "stop_name": "DYNASTY HOTEL",
+            "lat": 3.172329,
+            "lon": 101.692063
+          },
+          {
+            "stop_id": "GOKL08-009",
+            "stop_name": "IPD SENTUL",
+            "lat": 3.173906,
+            "lon": 101.692207
+          },
+          {
+            "stop_id": "GOKL08-010",
+            "stop_name": "PPR SERI TERENGGANU (OPP)",
+            "lat": 3.175664,
+            "lon": 101.69295
+          },
+          {
+            "stop_id": "1001523",
+            "stop_name": "WISMA HEALTH LANE",
+            "lat": 3.178328,
+            "lon": 101.692575
+          },
+          {
+            "stop_id": "1007541",
+            "stop_name": "D7 SENTUL",
+            "lat": 3.181057,
+            "lon": 101.692278
+          },
+          {
+            "stop_id": "1003167",
+            "stop_name": "SENTUL BOULEVARD (BARAT)",
+            "lat": 3.18493,
+            "lon": 101.691777
+          },
+          {
+            "stop_id": "1003375",
+            "stop_name": "SMK CONVENT SENTUL",
+            "lat": 3.186308,
+            "lon": 101.691537
+          },
+          {
+            "stop_id": "1002170",
+            "stop_name": "PASAR SENTUL",
+            "lat": 3.188028,
+            "lon": 101.691285
+          },
+          {
+            "stop_id": "1000769",
+            "stop_name": "SK SENTUL 2",
+            "lat": 3.19268,
+            "lon": 101.690752
+          },
+          {
+            "stop_id": "1008385",
+            "stop_name": "SENTUL PASAR DALAM",
+            "lat": 3.19544,
+            "lon": 101.690814
+          },
+          {
+            "stop_id": "1001162",
+            "stop_name": "SENTUL VILLAGE",
+            "lat": 3.203139,
+            "lon": 101.689339
+          },
+          {
+            "stop_id": "1008375",
+            "stop_name": "DARUL HIDAYAH",
+            "lat": 3.205044,
+            "lon": 101.689213
+          },
+          {
+            "stop_id": "1007546",
+            "stop_name": "GENIUS KURNIA",
+            "lat": 3.207962,
+            "lon": 101.689485
+          },
+          {
+            "stop_id": "1008371",
+            "stop_name": "KEMAS KG. BATU",
+            "lat": 3.210313,
+            "lon": 101.688236
+          },
+          {
+            "stop_id": "1008366",
+            "stop_name": "KLINIK KESIHATAN TAMAN BATU MUDA (OPP)",
+            "lat": 3.210564,
+            "lon": 101.683603
+          },
+          {
+            "stop_id": "1002613",
+            "stop_name": "PPR KG BATU MUDA",
+            "lat": 3.207956,
+            "lon": 101.680571
+          },
+          {
+            "stop_id": "1008365-2",
+            "stop_name": "MRT / KTM KAMPUNG BATU",
+            "lat": 3.20538,
+            "lon": 101.676085
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "route_id": "GOKL-09-(CHOCOLATE)",
+    "route_short_name": "GOKL 09",
+    "directions": [
+      {
+        "direction_id": 0,
+        "shape_id": "shp_GOKL_9",
+        "route_long_name": "LRT Sri Rampai - Taman Sri Rampai",
+        "stops": [
+          {
+            "stop_id": "1001827",
+            "stop_name": "LRT SRI RAMPAI",
+            "lat": 3.199055,
+            "lon": 101.737591
+          },
+          {
+            "stop_id": "1004212",
+            "stop_name": "WANGSA WALK MALL (OPP)",
+            "lat": 3.199794,
+            "lon": 101.742038
+          },
+          {
+            "stop_id": "1002290",
+            "stop_name": "FLAT WANGSA MAJU SEK 4 (BARAT)",
+            "lat": 3.202691,
+            "lon": 101.74373
+          },
+          {
+            "stop_id": "1000342",
+            "stop_name": "SK WANGSA MAJU SEK 4 (BARAT)",
+            "lat": 3.205402,
+            "lon": 101.741636
+          },
+          {
+            "stop_id": "1003152",
+            "stop_name": "SK WANGSA MAJU SEK 4 (TIMUR)",
+            "lat": 3.205772,
+            "lon": 101.739447
+          },
+          {
+            "stop_id": "1003748",
+            "stop_name": "FLAT WANGSA MAJU SEK 4 (TIMUR)",
+            "lat": 3.205026,
+            "lon": 101.739984
+          },
+          {
+            "stop_id": "1003877",
+            "stop_name": "FLAT WANGSA MAJU SEK 4 (SELATAN)",
+            "lat": 3.203702,
+            "lon": 101.740334
+          },
+          {
+            "stop_id": "1000986",
+            "stop_name": "WANGSA WALK MALL (TIMUR)",
+            "lat": 3.199555,
+            "lon": 101.743461
+          },
+          {
+            "stop_id": "1000459",
+            "stop_name": "AEON BIG WANGSA MAJU",
+            "lat": 3.197192,
+            "lon": 101.742789
+          },
+          {
+            "stop_id": "1000458",
+            "stop_name": "AEON BIG WANGSA MAJU (OPP)",
+            "lat": 3.197262,
+            "lon": 101.742708
+          },
+          {
+            "stop_id": "1006745",
+            "stop_name": "WANGSA WALK",
+            "lat": 3.199145,
+            "lon": 101.741408
+          },
+          {
+            "stop_id": "CHOCO-001",
+            "stop_name": "RESIDENSI WANGSAMAS",
+            "lat": 3.198199,
+            "lon": 101.7389
+          },
+          {
+            "stop_id": "1008647",
+            "stop_name": "INFINITI 3",
+            "lat": 3.194418,
+            "lon": 101.737587
+          },
+          {
+            "stop_id": "CHOCO-004",
+            "stop_name": "SUNWAY AVILA (OPP)",
+            "lat": 3.192514,
+            "lon": 101.73575
+          },
+          {
+            "stop_id": "1007524",
+            "stop_name": "RAMPAI COURT (SELATAN)",
+            "lat": 3.192382,
+            "lon": 101.734098
+          },
+          {
+            "stop_id": "1003859",
+            "stop_name": "TAMAN MEGAN SETAPAK",
+            "lat": 3.194397,
+            "lon": 101.730728
+          },
+          {
+            "stop_id": "1003850",
+            "stop_name": "ABU UBAIDAH AL-JARRAH",
+            "lat": 3.193514,
+            "lon": 101.728182
+          },
+          {
+            "stop_id": "1002273",
+            "stop_name": "TAMAN SETAPAK JAYA (UTARA)",
+            "lat": 3.192261,
+            "lon": 101.72769
+          },
+          {
+            "stop_id": "1002972",
+            "stop_name": "PPR DESA REJANG (OPP)",
+            "lat": 3.191508,
+            "lon": 101.729494
+          },
+          {
+            "stop_id": "1004237",
+            "stop_name": "SMK TAMAN SRI RAMPAI",
+            "lat": 3.191361,
+            "lon": 101.732349
+          },
+          {
+            "stop_id": "1001006",
+            "stop_name": "ITBM",
+            "lat": 3.189699,
+            "lon": 101.735945
+          },
+          {
+            "stop_id": "1008499",
+            "stop_name": "MEDAN SELERA SEK 10",
+            "lat": 3.188712,
+            "lon": 101.736755
+          },
+          {
+            "stop_id": "1003617",
+            "stop_name": "SURAU DARUL HUDA",
+            "lat": 3.187035,
+            "lon": 101.73586
+          },
+          {
+            "stop_id": "1007540",
+            "stop_name": "SEASON GARDEN",
+            "lat": 3.187456,
+            "lon": 101.734929
+          },
+          {
+            "stop_id": "1000623",
+            "stop_name": "ITBM (OPP)",
+            "lat": 3.18951,
+            "lon": 101.735145
+          },
+          {
+            "stop_id": "1004238",
+            "stop_name": "WISMA FELCRA",
+            "lat": 3.191216,
+            "lon": 101.733025
+          },
+          {
+            "stop_id": "1002971",
+            "stop_name": "PPR DESA REJANG",
+            "lat": 3.191472,
+            "lon": 101.729819
+          },
+          {
+            "stop_id": "1003858",
+            "stop_name": "MEDAN SELERA D'REJANG",
+            "lat": 3.191915,
+            "lon": 101.72766
+          },
+          {
+            "stop_id": "1008285",
+            "stop_name": "MASJID ABU UBAIDAH AL-JARRAH (OPP)",
+            "lat": 3.193505,
+            "lon": 101.728133
+          },
+          {
+            "stop_id": "1006124",
+            "stop_name": "WISMA RAMPAI",
+            "lat": 3.194476,
+            "lon": 101.730917
+          },
+          {
+            "stop_id": "1002703",
+            "stop_name": "RAMPAI COURT (SELATAN)",
+            "lat": 3.193269,
+            "lon": 101.732672
+          },
+          {
+            "stop_id": "CHOCO-003",
+            "stop_name": "SUNWAY AVILA",
+            "lat": 3.192163,
+            "lon": 101.737105
+          },
+          {
+            "stop_id": "1008648",
+            "stop_name": "VILLA WANGSAMAS",
+            "lat": 3.194606,
+            "lon": 101.73751
+          },
+          {
+            "stop_id": "1001827-2",
+            "stop_name": "LRT SRI RAMPAI",
+            "lat": 3.198897,
+            "lon": 101.737648
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "route_id": "GOKL-10-(PARROT-GREEN)",
+    "route_short_name": "GOKL 10",
+    "directions": [
+      {
+        "direction_id": 0,
+        "shape_id": "shp_GOKL_10",
+        "route_long_name": "MRT Maluri - Bandar Sri Permaisuri",
+        "stops": [
+          {
+            "stop_id": "PGREEN-0001",
+            "stop_name": "MRT MALURI PINTU D",
+            "lat": 3.122885,
+            "lon": 101.728401
+          },
+          {
+            "stop_id": "PGREEN-0002",
+            "stop_name": "FLAT SRI SABAH",
+            "lat": 3.117236,
+            "lon": 101.726428
+          },
+          {
+            "stop_id": "PGREEN-0003",
+            "stop_name": "FLAT SRI PULAU PINANG BLOK 13",
+            "lat": 3.116424,
+            "lon": 101.72423
+          },
+          {
+            "stop_id": "PGREEN-0004",
+            "stop_name": "INDAH MAS APARTMENT",
+            "lat": 3.118107,
+            "lon": 101.721661
+          },
+          {
+            "stop_id": "PGREEN-0005",
+            "stop_name": "FLAT SRI PULAU PINANG BLOK 1",
+            "lat": 3.117494,
+            "lon": 101.719742
+          },
+          {
+            "stop_id": "PGREEN-0006",
+            "stop_name": "MASJID AZZUBAIR IBNUL AWWAM (OPP)",
+            "lat": 3.114327,
+            "lon": 101.720417
+          },
+          {
+            "stop_id": "PGREEN-0007",
+            "stop_name": "PASAR BESAR CHERAS",
+            "lat": 3.112409,
+            "lon": 101.723754
+          },
+          {
+            "stop_id": "PGREEN-0008",
+            "stop_name": "PA SRI MELAKA (TIMUR)",
+            "lat": 3.111032,
+            "lon": 101.724784
+          },
+          {
+            "stop_id": "PGREEN-0009",
+            "stop_name": "PA SRI MELAKA BLOK 26",
+            "lat": 3.108649,
+            "lon": 101.722841
+          },
+          {
+            "stop_id": "PGREEN-0010",
+            "stop_name": "PA SRI MELAKA (BARAT)",
+            "lat": 3.108938,
+            "lon": 101.721808
+          },
+          {
+            "stop_id": "PGREEN-0011",
+            "stop_name": "PA SRI MELAKA BLOK 12",
+            "lat": 3.110024,
+            "lon": 101.721097
+          },
+          {
+            "stop_id": "PGREEN-0012",
+            "stop_name": "PA SRI MELAKA BLOK 6",
+            "lat": 3.111043,
+            "lon": 101.720278
+          },
+          {
+            "stop_id": "PGREEN-0013",
+            "stop_name": "PA SRI MELAKA BLOK 4",
+            "lat": 3.112306,
+            "lon": 101.721362
+          },
+          {
+            "stop_id": "PGREEN-0014",
+            "stop_name": "CONDO SRI MAS (OPP)",
+            "lat": 3.112966,
+            "lon": 101.721967
+          },
+          {
+            "stop_id": "PGREEN-0015",
+            "stop_name": "MASJID AZZUBAIR IBNUL AWWAM",
+            "lat": 3.114285,
+            "lon": 101.720327
+          },
+          {
+            "stop_id": "PGREEN-0016",
+            "stop_name": "SMK SRI PERMAISURI",
+            "lat": 3.107296,
+            "lon": 101.716749
+          },
+          {
+            "stop_id": "PGREEN-0017",
+            "stop_name": "TEKNOLOGI PEN. NEGERI W.P",
+            "lat": 3.104846,
+            "lon": 101.715004
+          },
+          {
+            "stop_id": "PGREEN-0018",
+            "stop_name": "KOMPLEKS PERMAISURI Q (OPP)",
+            "lat": 3.101909,
+            "lon": 101.712571
+          },
+          {
+            "stop_id": "PGREEN-0019",
+            "stop_name": "DATARAN DWI TASIK",
+            "lat": 3.099879,
+            "lon": 101.712034
+          },
+          {
+            "stop_id": "PGREEN-0020",
+            "stop_name": "SMK SERI TASIK",
+            "lat": 3.097218,
+            "lon": 101.7122
+          },
+          {
+            "stop_id": "PGREEN-0021",
+            "stop_name": "DATARAN DWI TASIK (OPP)",
+            "lat": 3.099062,
+            "lon": 101.711732
+          },
+          {
+            "stop_id": "PGREEN-0022",
+            "stop_name": "KOMPLEKS PERMAISURI Q",
+            "lat": 3.100669,
+            "lon": 101.71192
+          },
+          {
+            "stop_id": "PGREEN-0023",
+            "stop_name": "LAMAN TASIK CONDOMINIUM",
+            "lat": 3.104714,
+            "lon": 101.714628
+          },
+          {
+            "stop_id": "PGREEN-0024",
+            "stop_name": "VISTA TASIK",
+            "lat": 3.106461,
+            "lon": 101.715889
+          },
+          {
+            "stop_id": "PGREEN-0040",
+            "stop_name": "RESIDENSI AKASIA",
+            "lat": 3.109405,
+            "lon": 101.718051
+          },
+          {
+            "stop_id": "PGREEN-0025",
+            "stop_name": "BALAI POLIS SRI PERMAISURI",
+            "lat": 3.111907,
+            "lon": 101.718085
+          },
+          {
+            "stop_id": "PGREEN-0026",
+            "stop_name": "FLAT SRI JOHOR",
+            "lat": 3.111944,
+            "lon": 101.716345
+          },
+          {
+            "stop_id": "PGREEN-0027",
+            "stop_name": "LRT CHERAS",
+            "lat": 3.112374,
+            "lon": 101.714552
+          },
+          {
+            "stop_id": "PGREEN-0028",
+            "stop_name": "FLAT SRI JOHOR BLOK 29",
+            "lat": 3.113382,
+            "lon": 101.718484
+          },
+          {
+            "stop_id": "PGREEN-0029",
+            "stop_name": "FLAT SRI JOHOR BLOK 13",
+            "lat": 3.115014,
+            "lon": 101.718483
+          },
+          {
+            "stop_id": "PGREEN-0030",
+            "stop_name": "FLAT SRI JOHOR BLOK 3",
+            "lat": 3.116768,
+            "lon": 101.719365
+          },
+          {
+            "stop_id": "PGREEN-0031",
+            "stop_name": "INDAH MAS APARTMENT (OPP)",
+            "lat": 3.11815,
+            "lon": 101.721886
+          },
+          {
+            "stop_id": "PGREEN-0032",
+            "stop_name": "FLAT SRI PULAU PINANG BLOK 13 (OPP)",
+            "lat": 3.116461,
+            "lon": 101.724255
+          },
+          {
+            "stop_id": "PGREEN-0033",
+            "stop_name": "FLAT SRI SABAH BLOK 56",
+            "lat": 3.117922,
+            "lon": 101.727207
+          },
+          {
+            "stop_id": "PGREEN-0034",
+            "stop_name": "VERTICA KL CITY",
+            "lat": 3.119314,
+            "lon": 101.728177
+          },
+          {
+            "stop_id": "PGREEN-0035",
+            "stop_name": "MRT MALURI PINTU B",
+            "lat": 3.123874,
+            "lon": 101.727801
+          },
+          {
+            "stop_id": "PGREEN-0036",
+            "stop_name": "TERMINAL MALURI",
+            "lat": 3.123188,
+            "lon": 101.72823
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "route_id": "GOKL-11-(GREY)",
+    "route_short_name": "GOKL 11",
+    "directions": [
+      {
+        "direction_id": 0,
+        "shape_id": "shp_GOKL_11",
+        "route_long_name": "MRT Maluri - Bandar Tun Razak",
+        "stops": [
+          {
+            "stop_id": "PGREEN-0001",
+            "stop_name": "MRT MALURI PINTU D",
+            "lat": 3.122885,
+            "lon": 101.728401
+          },
+          {
+            "stop_id": "GREY-0002",
+            "stop_name": "ILLI KUALA LUMPUR",
+            "lat": 3.119254,
+            "lon": 101.728357
+          },
+          {
+            "stop_id": "GREY-0003",
+            "stop_name": "KOMPLEKS DARUL PUTERI",
+            "lat": 3.116636,
+            "lon": 101.728217
+          },
+          {
+            "stop_id": "GREY-0004",
+            "stop_name": "VELODROME KL",
+            "lat": 3.110388,
+            "lon": 101.728029
+          },
+          {
+            "stop_id": "GREY-1001",
+            "stop_name": "HOSPITAL REHABILITASI CHERAS",
+            "lat": 3.10625,
+            "lon": 101.728108
+          },
+          {
+            "stop_id": "GREY-0005",
+            "stop_name": "KLINIK KESIHATAN CHERAS",
+            "lat": 3.106611,
+            "lon": 101.725926
+          },
+          {
+            "stop_id": "GREY-0006",
+            "stop_name": "SM TEKNIK KUALA LUMPUR (OPP)",
+            "lat": 3.103559,
+            "lon": 101.724017
+          },
+          {
+            "stop_id": "GREY-0007",
+            "stop_name": "PUSAT PERUBATAN UKM",
+            "lat": 3.100442,
+            "lon": 101.722684
+          },
+          {
+            "stop_id": "GREY-0008",
+            "stop_name": "KELAB RENANG CHERAS (OPP)",
+            "lat": 3.098305,
+            "lon": 101.722459
+          },
+          {
+            "stop_id": "GREY-0009",
+            "stop_name": "INTERNATIONAL YOUTH CENTRE (OPP)",
+            "lat": 3.09635,
+            "lon": 101.72288
+          },
+          {
+            "stop_id": "GREY-0010",
+            "stop_name": "INSTITUT LATIHAN DBKL (OPP)",
+            "lat": 3.093202,
+            "lon": 101.722987
+          },
+          {
+            "stop_id": "GREY-0011",
+            "stop_name": "BALAI BOMBA BTR",
+            "lat": 3.090606,
+            "lon": 101.721603
+          },
+          {
+            "stop_id": "GREY-0012",
+            "stop_name": "MASJID SAIDINA OTHMAN (OPP)",
+            "lat": 3.090412,
+            "lon": 101.717541
+          },
+          {
+            "stop_id": "GREY-0013",
+            "stop_name": "VISTA AMANI",
+            "lat": 3.096165,
+            "lon": 101.71521
+          },
+          {
+            "stop_id": "GREY-0014",
+            "stop_name": "CENDANA APARTMENT",
+            "lat": 3.098521,
+            "lon": 101.713001
+          },
+          {
+            "stop_id": "PGREEN-0020",
+            "stop_name": "SMK SERI TASIK",
+            "lat": 3.097218,
+            "lon": 101.7122
+          },
+          {
+            "stop_id": "GREY-0016",
+            "stop_name": "CENDANA APARTMENT (OPP)",
+            "lat": 3.098673,
+            "lon": 101.713084
+          },
+          {
+            "stop_id": "GREY-0040",
+            "stop_name": "PUSTAKA KL",
+            "lat": 3.097887,
+            "lon": 101.71484
+          },
+          {
+            "stop_id": "GREY-0041",
+            "stop_name": "VISTA AMANI (OPP)",
+            "lat": 3.096342,
+            "lon": 101.715314
+          },
+          {
+            "stop_id": "GREY-0017",
+            "stop_name": "MASJID SAIDINA OTHMAN",
+            "lat": 3.090494,
+            "lon": 101.717582
+          },
+          {
+            "stop_id": "GREY-0018",
+            "stop_name": "DESA BANGSAWAN APARTMENT",
+            "lat": 3.089132,
+            "lon": 101.718727
+          },
+          {
+            "stop_id": "GREY-0019",
+            "stop_name": "PA SRI LABUAN",
+            "lat": 3.090637,
+            "lon": 101.721475
+          },
+          {
+            "stop_id": "GREY-0020",
+            "stop_name": "INSTITUT LATIHAN DBKL (OPP)",
+            "lat": 3.093128,
+            "lon": 101.722811
+          },
+          {
+            "stop_id": "GREY-0021",
+            "stop_name": "INTERNATIONAL YOUTH CENTRE",
+            "lat": 3.09601,
+            "lon": 101.722752
+          },
+          {
+            "stop_id": "GREY-0022",
+            "stop_name": "STADIUM BOLA SEPAK",
+            "lat": 3.099712,
+            "lon": 101.722371
+          },
+          {
+            "stop_id": "GREY-0023",
+            "stop_name": "SM TEKNIK KUALA LUMPUR",
+            "lat": 3.103206,
+            "lon": 101.723675
+          },
+          {
+            "stop_id": "GREY-0024",
+            "stop_name": "KLINIK KESIHATAN CHERAS (OPP)",
+            "lat": 3.106531,
+            "lon": 101.725686
+          },
+          {
+            "stop_id": "GREY-0025",
+            "stop_name": "VELODROME KL (OPP)",
+            "lat": 3.110546,
+            "lon": 101.727814
+          },
+          {
+            "stop_id": "GREY-0026",
+            "stop_name": "FLAT SRI SABAH",
+            "lat": 3.116793,
+            "lon": 101.728038
+          },
+          {
+            "stop_id": "PGREEN-0034",
+            "stop_name": "VERTICA KL CITY",
+            "lat": 3.119314,
+            "lon": 101.728177
+          },
+          {
+            "stop_id": "PGREEN-0035-2",
+            "stop_name": "MRT MALURI PINTU B (OPP)",
+            "lat": 3.123942,
+            "lon": 101.727548
+          },
+          {
+            "stop_id": "GREY-0029",
+            "stop_name": "SUNWAY VELOCITY (OPP)",
+            "lat": 3.126734,
+            "lon": 101.723573
+          },
+          {
+            "stop_id": "GREY-0030",
+            "stop_name": "QUEENS AVENUE PLAZA 393",
+            "lat": 3.128928,
+            "lon": 101.721475
+          },
+          {
+            "stop_id": "GREY-0031",
+            "stop_name": "MRT COCHRANE",
+            "lat": 3.133467,
+            "lon": 101.722685
+          },
+          {
+            "stop_id": "GREY-0032",
+            "stop_name": "WISMA INDAH",
+            "lat": 3.133763,
+            "lon": 101.718374
+          },
+          {
+            "stop_id": "GREY-0033",
+            "stop_name": "WARISAN CITY VIEW (OPP)",
+            "lat": 3.128965,
+            "lon": 101.720453
+          },
+          {
+            "stop_id": "GREY-0034",
+            "stop_name": "SUNWAY VELOCITY RESIDENCE",
+            "lat": 3.127712,
+            "lon": 101.722253
+          },
+          {
+            "stop_id": "PGREEN-0036",
+            "stop_name": "TERMINAL MALURI",
+            "lat": 3.123188,
+            "lon": 101.72823
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "route_id": "GOKL-06-(PINK)",
+    "route_short_name": "GOKL 06",
+    "directions": [
+      {
+        "direction_id": 0,
+        "shape_id": "shp_GOKL_6",
+        "route_long_name": "PPR Pantai Ria - LRT Universiti",
+        "stops": [
+          {
+            "stop_id": "1002609",
+            "stop_name": "PPR PANTAI RIA",
+            "lat": 3.097961,
+            "lon": 101.67151
+          },
+          {
+            "stop_id": "1000779",
+            "stop_name": "PPR SERI PANTAI",
+            "lat": 3.105984,
+            "lon": 101.674146
+          },
+          {
+            "stop_id": "1000762",
+            "stop_name": "TAMAN BUKIT ANGKASA (TIMUR)",
+            "lat": 3.107231497,
+            "lon": 101.6718535
+          },
+          {
+            "stop_id": "GOKL001",
+            "stop_name": "KLINIK KOMUNITI KERINCHI",
+            "lat": 3.108281,
+            "lon": 101.668854
+          },
+          {
+            "stop_id": "1000453",
+            "stop_name": "BANGSAR SOUTH",
+            "lat": 3.108923825,
+            "lon": 101.6679988
+          },
+          {
+            "stop_id": "1000227",
+            "stop_name": "NEXUS BANGSAR SOUTH",
+            "lat": 3.109979,
+            "lon": 101.666102
+          },
+          {
+            "stop_id": "1001833",
+            "stop_name": "STESEN LRT UNIVERSITI (TIMUR)",
+            "lat": 3.114205,
+            "lon": 101.662432
+          },
+          {
+            "stop_id": "1001897",
+            "stop_name": "MASJID AR-RAHMAN UM",
+            "lat": 3.117332,
+            "lon": 101.662854
+          },
+          {
+            "stop_id": "1004178",
+            "stop_name": "STADIUM HOKI KL",
+            "lat": 3.118417,
+            "lon": 101.665005
+          },
+          {
+            "stop_id": "1003761",
+            "stop_name": "IPD PANTAI",
+            "lat": 3.117507,
+            "lon": 101.667086
+          },
+          {
+            "stop_id": "1000366",
+            "stop_name": "SK BANGSAR (OPP)",
+            "lat": 3.116962,
+            "lon": 101.670663
+          },
+          {
+            "stop_id": "1000096",
+            "stop_name": "KTM ANGKASAPURI",
+            "lat": 3.112333,
+            "lon": 101.673523
+          },
+          {
+            "stop_id": "1008174",
+            "stop_name": "PPR SRI CEMPAKA",
+            "lat": 3.100732,
+            "lon": 101.673803
+          },
+          {
+            "stop_id": "1002609-2",
+            "stop_name": "PPR PANTAI RIA",
+            "lat": 3.097832,
+            "lon": 101.671762
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "route_id": "GOKL-12-(CREAM)",
+    "route_short_name": "GOKL 12",
+    "directions": [
+      {
+        "direction_id": 0,
+        "shape_id": "shp_GOKL_12",
+        "route_long_name": "Taman Fadason - MRT Sri Delima",
+        "stops": [
+          {
+            "stop_id": "CREAM-001",
+            "stop_name": "HAB TAMAN FADASON",
+            "lat": 3.215053,
+            "lon": 101.653303
+          },
+          {
+            "stop_id": "CREAM-002",
+            "stop_name": "FLAT MUTIARA FADASON",
+            "lat": 3.214721,
+            "lon": 101.65331
+          },
+          {
+            "stop_id": "CREAM-003",
+            "stop_name": "RIMBUNAN MELATI",
+            "lat": 3.217773,
+            "lon": 101.652329
+          },
+          {
+            "stop_id": "CREAM-004",
+            "stop_name": "THE BEAT @ KIARA BAY",
+            "lat": 3.226189,
+            "lon": 101.650668
+          },
+          {
+            "stop_id": "CREAM-005",
+            "stop_name": "RESIDENSI AVA @ KIARA BAY",
+            "lat": 3.224161,
+            "lon": 101.652651
+          },
+          {
+            "stop_id": "CREAM-006",
+            "stop_name": "KLINIK KESIHATAN JINJANG",
+            "lat": 3.220285,
+            "lon": 101.655097
+          },
+          {
+            "stop_id": "CREAM-007",
+            "stop_name": "JALAN BENTENG BARAT",
+            "lat": 3.222444,
+            "lon": 101.65606
+          },
+          {
+            "stop_id": "CREAM-008",
+            "stop_name": "TAMAN AMAN PUTRA",
+            "lat": 3.224649,
+            "lon": 101.656544
+          },
+          {
+            "stop_id": "CREAM-009",
+            "stop_name": "PPR SRI AMAN JINJANG",
+            "lat": 3.224511,
+            "lon": 101.659555
+          },
+          {
+            "stop_id": "CREAM-010",
+            "stop_name": "PPR BERINGIN",
+            "lat": 3.217638,
+            "lon": 101.662353
+          },
+          {
+            "stop_id": "CREAM-011",
+            "stop_name": "SK LA SALLE JINJANG",
+            "lat": 3.213865,
+            "lon": 101.662208
+          },
+          {
+            "stop_id": "CREAM-012",
+            "stop_name": "PUSAT KESIHATAN KEPONG (OPP)",
+            "lat": 3.209164,
+            "lon": 101.662618
+          },
+          {
+            "stop_id": "CREAM-013",
+            "stop_name": "MRT SRI DELIMA",
+            "lat": 3.20664,
+            "lon": 101.666173
+          },
+          {
+            "stop_id": "CREAM-014",
+            "stop_name": "BREM MALL KEPONG",
+            "lat": 3.203758,
+            "lon": 101.669002
+          },
+          {
+            "stop_id": "CREAM-015",
+            "stop_name": "MRT SRI DELIMA (OPP)",
+            "lat": 3.205949,
+            "lon": 101.666729
+          },
+          {
+            "stop_id": "CREAM-016",
+            "stop_name": "JINJANG CHINESE CENTER",
+            "lat": 3.207293,
+            "lon": 101.663792
+          },
+          {
+            "stop_id": "CREAM-017",
+            "stop_name": "PEJABAT CAWANGAN DBKL KEPONG (OPP)",
+            "lat": 3.208164,
+            "lon": 101.659575
+          },
+          {
+            "stop_id": "CREAM-018",
+            "stop_name": "MRT JINJANG",
+            "lat": 3.208932,
+            "lon": 101.655592
+          },
+          {
+            "stop_id": "CREAM-019",
+            "stop_name": "PMU JINJANG",
+            "lat": 3.208645,
+            "lon": 101.654591
+          },
+          {
+            "stop_id": "CREAM-020",
+            "stop_name": "PUSAT KOMERSIAL KEPONG",
+            "lat": 3.208466,
+            "lon": 101.652711
+          },
+          {
+            "stop_id": "CREAM-021",
+            "stop_name": "EPF / KWSP KEPONG",
+            "lat": 3.210748,
+            "lon": 101.652032
+          },
+          {
+            "stop_id": "CREAM-022",
+            "stop_name": "PUSAT KOMERSIAL TAMAN FADASON",
+            "lat": 3.214898,
+            "lon": 101.652258
+          },
+          {
+            "stop_id": "CREAM-023",
+            "stop_name": "TAMAN TASIK METROPOLITAN KEPONG",
+            "lat": 3.228813,
+            "lon": 101.650094
+          },
+          {
+            "stop_id": "CREAM-024",
+            "stop_name": "THE HENGE KEPONG",
+            "lat": 3.220492,
+            "lon": 101.640921
+          },
+          {
+            "stop_id": "CREAM-025",
+            "stop_name": "RESIDENSI KEPONGMAS",
+            "lat": 3.218975,
+            "lon": 101.642952
+          },
+          {
+            "stop_id": "CREAM-026",
+            "stop_name": "TAMAN USAHAWAN KEPONG",
+            "lat": 3.218335,
+            "lon": 101.646816
+          },
+          {
+            "stop_id": "CREAM-027",
+            "stop_name": "LAMAN RIMBUNAN KEPONG",
+            "lat": 3.218452,
+            "lon": 101.650202
+          },
+          {
+            "stop_id": "CREAM-001-2",
+            "stop_name": "HAB TAMAN FADASON",
+            "lat": 3.215272,
+            "lon": 101.653303
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "route_id": "GOKL-13-(MAGENTA)",
+    "route_short_name": "GOKL 13",
+    "directions": [
+      {
+        "direction_id": 0,
+        "shape_id": "shp_GOKL_13",
+        "route_long_name": "MRT Jinjang - MATRADE",
+        "stops": [
+          {
+            "stop_id": "CREAM-018",
+            "stop_name": "MRT JINJANG",
+            "lat": 3.208932,
+            "lon": 101.655592
+          },
+          {
+            "stop_id": "CREAM-019",
+            "stop_name": "PMU JINJANG",
+            "lat": 3.208645,
+            "lon": 101.654591
+          },
+          {
+            "stop_id": "MAGENTA-003",
+            "stop_name": "PUSAT KOMERSIAL JINJANG",
+            "lat": 3.208451,
+            "lon": 101.652736
+          },
+          {
+            "stop_id": "MAGENTA-004",
+            "stop_name": "MADRASAH AL-ISLAH KEPONG",
+            "lat": 3.209449,
+            "lon": 101.64689
+          },
+          {
+            "stop_id": "MAGENTA-005",
+            "stop_name": "TAMAN KEPONG BARU",
+            "lat": 3.206372,
+            "lon": 101.643845
+          },
+          {
+            "stop_id": "MAGENTA-006",
+            "stop_name": "PASAR MALAM KEPONG BARU",
+            "lat": 3.20331,
+            "lon": 101.644753
+          },
+          {
+            "stop_id": "MAGENTA-007",
+            "stop_name": "TAMAN SRI SEGAMBUT",
+            "lat": 3.194591,
+            "lon": 101.656654
+          },
+          {
+            "stop_id": "MAGENTA-008",
+            "stop_name": "RESIDENSI SUNGAI UDANG (OPP)",
+            "lat": 3.193946,
+            "lon": 101.661344
+          },
+          {
+            "stop_id": "MAGENTA-009",
+            "stop_name": "STESEN KTM SEGAMBUT",
+            "lat": 3.186998,
+            "lon": 101.66516
+          },
+          {
+            "stop_id": "MAGENTA-010",
+            "stop_name": "FLAT SEGAMBUT SPPK (OPP)",
+            "lat": 3.184635,
+            "lon": 101.661032
+          },
+          {
+            "stop_id": "MAGENTA-011",
+            "stop_name": "KUATERS KERAJAAN JALAN DUTA",
+            "lat": 3.183151,
+            "lon": 101.66403
+          },
+          {
+            "stop_id": "MAGENTA-012",
+            "stop_name": "MATRADE",
+            "lat": 3.175385,
+            "lon": 101.668395
+          },
+          {
+            "stop_id": "MAGENTA-013",
+            "stop_name": "MEDAN SELERA JALAN DUTA",
+            "lat": 3.173972,
+            "lon": 101.6718
+          },
+          {
+            "stop_id": "MAGENTA-014",
+            "stop_name": "MASJID WILAYAH",
+            "lat": 3.171567,
+            "lon": 101.672428
+          },
+          {
+            "stop_id": "MAGENTA-015",
+            "stop_name": "MAHKAMAH SYARIAH WP",
+            "lat": 3.169078,
+            "lon": 101.667722
+          },
+          {
+            "stop_id": "MAGENTA-016",
+            "stop_name": "PUBLIKA (OPP)",
+            "lat": 3.17023,
+            "lon": 101.665343
+          },
+          {
+            "stop_id": "MAGENTA-017",
+            "stop_name": "SK KIARA MAS",
+            "lat": 3.176716,
+            "lon": 101.663704
+          },
+          {
+            "stop_id": "MAGENTA-018",
+            "stop_name": "DUTA KENSINGTON",
+            "lat": 3.18216,
+            "lon": 101.663931
+          },
+          {
+            "stop_id": "MAGENTA-019",
+            "stop_name": "CHANGKAT KIARA (OPP)",
+            "lat": 3.183148,
+            "lon": 101.662442
+          },
+          {
+            "stop_id": "MAGENTA-020",
+            "stop_name": "FLAT SEGAMBUT SPPK",
+            "lat": 3.184484,
+            "lon": 101.66102
+          },
+          {
+            "stop_id": "MAGENTA-021",
+            "stop_name": "STESEN KTM SEGAMBUT",
+            "lat": 3.187982,
+            "lon": 101.663933
+          },
+          {
+            "stop_id": "MAGENTA-022",
+            "stop_name": "TAMAN SEJAHTERA (OPP)",
+            "lat": 3.190186,
+            "lon": 101.662659
+          },
+          {
+            "stop_id": "MAGENTA-023",
+            "stop_name": "RESIDENSI SUNGAI UDANG",
+            "lat": 3.193727,
+            "lon": 101.661234
+          },
+          {
+            "stop_id": "MAGENTA-025",
+            "stop_name": "TEMPLE MARIAMMAN (OPP)",
+            "lat": 3.198019,
+            "lon": 101.659703
+          },
+          {
+            "stop_id": "MAGENTA-024",
+            "stop_name": "GREEN VIEW APARTMENT",
+            "lat": 3.202695,
+            "lon": 101.657751
+          },
+          {
+            "stop_id": "CREAM-018-2",
+            "stop_name": "MRT JINJANG",
+            "lat": 3.208615,
+            "lon": 101.655981
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "route_id": "GOKL-15",
+    "route_short_name": "GOKL 15",
+    "directions": [
+      {
+        "direction_id": 0,
+        "shape_id": "shp_GOKL_15",
+        "route_long_name": "Alam Damai - HUKM",
+        "stops": [
+          {
+            "stop_id": "GOKL15001",
+            "stop_name": "HUB PRIMA ALAM DAMAI (OPP)",
+            "lat": 3.054907,
+            "lon": 101.74299
+          },
+          {
+            "stop_id": "GOKL15002",
+            "stop_name": "PANGSAPURI SERI PERINDU",
+            "lat": 3.054939,
+            "lon": 101.740303
+          },
+          {
+            "stop_id": "GOKL15003",
+            "stop_name": "FLAT TAMAN DESA CHERAS BLOK 11",
+            "lat": 3.054926,
+            "lon": 101.738939
+          },
+          {
+            "stop_id": "GOKL15004",
+            "stop_name": "FLAT TAMAN DESA CHERAS BLOK 5",
+            "lat": 3.056981,
+            "lon": 101.737391
+          },
+          {
+            "stop_id": "GOKL15005",
+            "stop_name": "SMK ALAM DAMAI",
+            "lat": 3.058047,
+            "lon": 101.740282
+          },
+          {
+            "stop_id": "GOKL15006",
+            "stop_name": "SK ALAM DAMAI",
+            "lat": 3.058065,
+            "lon": 101.742894
+          },
+          {
+            "stop_id": "GOKL15007",
+            "stop_name": "DEWAN SERBAGUNA ALAM DAMAI",
+            "lat": 3.057762,
+            "lon": 101.745497
+          },
+          {
+            "stop_id": "GOKL15008",
+            "stop_name": "JALAN DAMAI PUSPA 6",
+            "lat": 3.060051,
+            "lon": 101.746089
+          },
+          {
+            "stop_id": "GOKL15009",
+            "stop_name": "MADRASAH EHSANIAH (OPP)",
+            "lat": 3.06215,
+            "lon": 101.746078
+          },
+          {
+            "stop_id": "GOKL15010",
+            "stop_name": "TAMAN BUKIT ANGGERIK",
+            "lat": 3.063696,
+            "lon": 101.746087
+          },
+          {
+            "stop_id": "GOKL15011",
+            "stop_name": "PETRONAS ALAM DAMAI",
+            "lat": 3.0705,
+            "lon": 101.745738
+          },
+          {
+            "stop_id": "GOKL15012",
+            "stop_name": "HENTIAN JALAN 4 (SELATAN)",
+            "lat": 3.073357,
+            "lon": 101.74571
+          },
+          {
+            "stop_id": "GOKL15013",
+            "stop_name": "PUSAT KOMERSIAL TAMAN LEN SENG",
+            "lat": 3.073748,
+            "lon": 101.743672
+          },
+          {
+            "stop_id": "GOKL15014",
+            "stop_name": "RESIDENSI MAJESTIC MAXIM (OPP)",
+            "lat": 3.075663,
+            "lon": 101.742051
+          },
+          {
+            "stop_id": "GOKL15015",
+            "stop_name": "MANDARINA COURT",
+            "lat": 3.076862,
+            "lon": 101.738671
+          },
+          {
+            "stop_id": "GOKL15016",
+            "stop_name": "SMK ORKID DESA (OPP)",
+            "lat": 3.076345,
+            "lon": 101.737328
+          },
+          {
+            "stop_id": "GOKL15017",
+            "stop_name": "ALTITUDE CONDO",
+            "lat": 3.076597,
+            "lon": 101.735286
+          },
+          {
+            "stop_id": "GOKL15018",
+            "stop_name": "LE QUADRI HOTEL",
+            "lat": 3.077314,
+            "lon": 101.733144
+          },
+          {
+            "stop_id": "GOKL15019",
+            "stop_name": "PUNCAK BAYAN CONDO",
+            "lat": 3.078536,
+            "lon": 101.730804
+          },
+          {
+            "stop_id": "GOKL15020",
+            "stop_name": "PERINDUSTRIAN DESA TUN RAZAK",
+            "lat": 3.079521,
+            "lon": 101.724189
+          },
+          {
+            "stop_id": "GOKL15021",
+            "stop_name": "PERSIARAN MEWAH (UTARA)",
+            "lat": 3.083803,
+            "lon": 101.722903
+          },
+          {
+            "stop_id": "GOKL15022",
+            "stop_name": "SIMPANG MEWAH 12",
+            "lat": 3.084431,
+            "lon": 101.721807
+          },
+          {
+            "stop_id": "GOKL15023",
+            "stop_name": "SIMPANG BANGSAWAN",
+            "lat": 3.084661,
+            "lon": 101.719305
+          },
+          {
+            "stop_id": "GOKL15024",
+            "stop_name": "SIMPANG IKHLAS 5",
+            "lat": 3.085638,
+            "lon": 101.716565
+          },
+          {
+            "stop_id": "GOKL15025",
+            "stop_name": "FLAT SRI KOTA",
+            "lat": 3.087891,
+            "lon": 101.715038
+          },
+          {
+            "stop_id": "GOKL15026",
+            "stop_name": "FLAT TAMAN MULIA (1)",
+            "lat": 3.088384,
+            "lon": 101.715631
+          },
+          {
+            "stop_id": "GOKL15027",
+            "stop_name": "FLAT TAMAN MULIA (2)",
+            "lat": 3.089292,
+            "lon": 101.715735
+          },
+          {
+            "stop_id": "GOKL15028",
+            "stop_name": "TAMAN MULIA",
+            "lat": 3.090388,
+            "lon": 101.71669
+          },
+          {
+            "stop_id": "GOKL15029",
+            "stop_name": "MASJID SAIDINA OTHMAN",
+            "lat": 3.090472,
+            "lon": 101.717583
+          },
+          {
+            "stop_id": "GOKL15030",
+            "stop_name": "APARTMENT DESA BANGSAWAN",
+            "lat": 3.089092,
+            "lon": 101.718788
+          },
+          {
+            "stop_id": "GREY-0019",
+            "stop_name": "PA SRI LABUAN",
+            "lat": 3.090637,
+            "lon": 101.721475
+          },
+          {
+            "stop_id": "GOKL15031",
+            "stop_name": "INSTITUT LATIHAN DBKL",
+            "lat": 3.093142,
+            "lon": 101.722828
+          },
+          {
+            "stop_id": "GOKL15032",
+            "stop_name": "INTERNATIONAL YOUTH CENTER",
+            "lat": 3.096019,
+            "lon": 101.722779
+          },
+          {
+            "stop_id": "GOKL15033",
+            "stop_name": "HUKM",
+            "lat": 3.099329,
+            "lon": 101.723062
+          },
+          {
+            "stop_id": "GOKL15034",
+            "stop_name": "KELAB RENANG CHERAS (OPP)",
+            "lat": 3.098303,
+            "lon": 101.722471
+          },
+          {
+            "stop_id": "GOKL15035",
+            "stop_name": "INTERNATIONAL YOUTH CENTER (OPP)",
+            "lat": 3.096347,
+            "lon": 101.722859
+          },
+          {
+            "stop_id": "GOKL15036",
+            "stop_name": "INSTITUT LATIHAN DBKL (OPP)",
+            "lat": 3.093353,
+            "lon": 101.723025
+          },
+          {
+            "stop_id": "GOKL15037",
+            "stop_name": "BALAI BOMBA BTR",
+            "lat": 3.090634,
+            "lon": 101.7216
+          },
+          {
+            "stop_id": "GOKL15038",
+            "stop_name": "THE HOLMES 2",
+            "lat": 3.088929,
+            "lon": 101.720397
+          },
+          {
+            "stop_id": "GOKL15039",
+            "stop_name": "MASJID SAIDINA OTHMAN (OPP)",
+            "lat": 3.090382,
+            "lon": 101.717581
+          },
+          {
+            "stop_id": "GOKL15040",
+            "stop_name": "TAMAN MULIA (OPP)",
+            "lat": 3.090314,
+            "lon": 101.716646
+          },
+          {
+            "stop_id": "GOKL15041",
+            "stop_name": "FLAT SERI KOTA (OPP)",
+            "lat": 3.088322,
+            "lon": 101.715598
+          },
+          {
+            "stop_id": "GOKL15042",
+            "stop_name": "SURAU AL AMIN (OPP)",
+            "lat": 3.086519,
+            "lon": 101.715833
+          },
+          {
+            "stop_id": "GOKL14000",
+            "stop_name": "SIMPANG MAKMUR 6",
+            "lat": 3.085424,
+            "lon": 101.716982
+          },
+          {
+            "stop_id": "GOKL15044",
+            "stop_name": "SIMPANG JUJUR 4",
+            "lat": 3.084663,
+            "lon": 101.71955
+          },
+          {
+            "stop_id": "GOKL15045",
+            "stop_name": "PUSPAKOM CHERAS",
+            "lat": 3.07956,
+            "lon": 101.724613
+          },
+          {
+            "stop_id": "GOKL15046",
+            "stop_name": "ANGKASA CONDO",
+            "lat": 3.078594,
+            "lon": 101.731201
+          },
+          {
+            "stop_id": "GOKL15047",
+            "stop_name": "UCSI UNIVERSITY",
+            "lat": 3.077604,
+            "lon": 101.73316
+          },
+          {
+            "stop_id": "GOKL15048",
+            "stop_name": "SMK ORKID DESA",
+            "lat": 3.076828,
+            "lon": 101.737815
+          },
+          {
+            "stop_id": "GOKL15050",
+            "stop_name": "RESIDENST MAJESTIC MAXIM",
+            "lat": 3.075664,
+            "lon": 101.74209
+          },
+          {
+            "stop_id": "GOKL15051",
+            "stop_name": "TAMAN LEN SENG",
+            "lat": 3.074029,
+            "lon": 101.744237
+          },
+          {
+            "stop_id": "GOKL15052",
+            "stop_name": "HENTIAN JALAN 4 (UTARA)",
+            "lat": 3.072482,
+            "lon": 101.745742
+          },
+          {
+            "stop_id": "GOKL15053",
+            "stop_name": "PETRONAS ALAM DAMAI (OPP)",
+            "lat": 3.070515,
+            "lon": 101.745777
+          },
+          {
+            "stop_id": "GOKL15054",
+            "stop_name": "FLAT TAMAN BUKIT ANGGERIK",
+            "lat": 3.064858,
+            "lon": 101.746118
+          },
+          {
+            "stop_id": "GOKL15055",
+            "stop_name": "TAMAN BUKIT ANGGERIK (UTARA)",
+            "lat": 3.062835,
+            "lon": 101.746124
+          },
+          {
+            "stop_id": "GOKL15056",
+            "stop_name": "TAMAN BUKIT ANGGERIK (SELATAN)",
+            "lat": 3.060605,
+            "lon": 101.746122
+          },
+          {
+            "stop_id": "GOKL15057",
+            "stop_name": "DEWAN SERBAGUNA ALAM DAMAI (OPP)",
+            "lat": 3.057713,
+            "lon": 101.745743
+          },
+          {
+            "stop_id": "GOKL15001-1",
+            "stop_name": "HUB PRIMA ALAM DAMAI (OPP)",
+            "lat": 3.054909,
+            "lon": 101.743279
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "route_id": "GOKL-14",
+    "route_short_name": "GOKL 14",
+    "directions": [
+      {
+        "direction_id": 0,
+        "shape_id": "shp_GOKL_14",
+        "route_long_name": "LRT Muhibbah - PPR Pinggiran Bukit Jalil",
+        "stops": [
+          {
+            "stop_id": "GOKL1402",
+            "stop_name": "LRT MUHIBBAH",
+            "lat": 3.061999,
+            "lon": 101.663106
+          },
+          {
+            "stop_id": "GOKL1403",
+            "stop_name": "BUKIT OUG KONDO",
+            "lat": 3.062004,
+            "lon": 101.667821
+          },
+          {
+            "stop_id": "GOKL1404",
+            "stop_name": "GREEN AVENUE",
+            "lat": 3.058347,
+            "lon": 101.674367
+          },
+          {
+            "stop_id": "GOKL1405",
+            "stop_name": "THE LINK BUKIT JALIL 2",
+            "lat": 3.052095,
+            "lon": 101.678411
+          },
+          {
+            "stop_id": "GOKL1406",
+            "stop_name": "PAVILLION BUKIT JALIL",
+            "lat": 3.048941,
+            "lon": 101.670911
+          },
+          {
+            "stop_id": "GOKL1407",
+            "stop_name": "BALAI POLIS BUKIT JALIL (OPP)",
+            "lat": 3.051775,
+            "lon": 101.666106
+          },
+          {
+            "stop_id": "GOKL1408",
+            "stop_name": "ALAM SUTERA",
+            "lat": 3.051512,
+            "lon": 101.664642
+          },
+          {
+            "stop_id": "GOKL1409",
+            "stop_name": "TAMAN LTAT",
+            "lat": 3.048766,
+            "lon": 101.664553
+          },
+          {
+            "stop_id": "GOKL1410",
+            "stop_name": "PARAGON HEIGHTS (OPP)",
+            "lat": 3.045804,
+            "lon": 101.658785
+          },
+          {
+            "stop_id": "GOKL1411",
+            "stop_name": "PPR PINGGIRAN BUKIT JALIL",
+            "lat": 3.047799,
+            "lon": 101.653798
+          },
+          {
+            "stop_id": "GOKL1412",
+            "stop_name": "APARTMENT SERI CERIA",
+            "lat": 3.049926,
+            "lon": 101.654248
+          },
+          {
+            "stop_id": "GOKL1413",
+            "stop_name": "BUS U TURN / RESTING AREA",
+            "lat": 3.050364,
+            "lon": 101.654346
+          },
+          {
+            "stop_id": "GOKL1414",
+            "stop_name": "PPR PINGGIRAN BUKIT JALIL (OPP)",
+            "lat": 3.047829,
+            "lon": 101.653917
+          },
+          {
+            "stop_id": "GOKL1415",
+            "stop_name": "PARAGON HEIGHTS",
+            "lat": 3.045952,
+            "lon": 101.658828
+          },
+          {
+            "stop_id": "GOKL1416",
+            "stop_name": "IMPIANA SKY RESIDENCE",
+            "lat": 3.045474,
+            "lon": 101.671395
+          },
+          {
+            "stop_id": "GOKL1417",
+            "stop_name": "PAVILLION BUKIT JALIL",
+            "lat": 3.050072,
+            "lon": 101.673762
+          },
+          {
+            "stop_id": "GOKL1418",
+            "stop_name": "THE PARK BUKIT JALIL",
+            "lat": 3.052921,
+            "lon": 101.67283
+          },
+          {
+            "stop_id": "GOKL1419",
+            "stop_name": "TREEZ CONDO",
+            "lat": 3.05605,
+            "lon": 101.672755
+          },
+          {
+            "stop_id": "GOKL1420",
+            "stop_name": "GREEN AVENUE CONDO (OPP)",
+            "lat": 3.058677,
+            "lon": 101.674085
+          },
+          {
+            "stop_id": "GOKL1421",
+            "stop_name": "WALTZ RESIDENCES",
+            "lat": 3.069378,
+            "lon": 101.672319
+          },
+          {
+            "stop_id": "GOKL1422",
+            "stop_name": "TAMAN YARL TIMUR (OPP)",
+            "lat": 3.072765,
+            "lon": 101.670947
+          },
+          {
+            "stop_id": "GOKL1423",
+            "stop_name": "SK SERI MEGA",
+            "lat": 3.076606,
+            "lon": 101.670238
+          },
+          {
+            "stop_id": "GOKL1424",
+            "stop_name": "PLAZA OUG (OPP)",
+            "lat": 3.079542,
+            "lon": 101.670674
+          },
+          {
+            "stop_id": "GOKL1425",
+            "stop_name": "TAMAN YARL UTARA",
+            "lat": 3.082035,
+            "lon": 101.668535
+          },
+          {
+            "stop_id": "GOKL1426",
+            "stop_name": "MASJID ABDUL RAHMAN",
+            "lat": 3.07977,
+            "lon": 101.665438
+          },
+          {
+            "stop_id": "GOKL1427",
+            "stop_name": "PANGSAPURI SRI JATI",
+            "lat": 3.077675,
+            "lon": 101.663694
+          },
+          {
+            "stop_id": "GOKL1428",
+            "stop_name": "SMK DHARMA",
+            "lat": 3.076258,
+            "lon": 101.662202
+          },
+          {
+            "stop_id": "GOKL1429",
+            "stop_name": "SHELL TAMAN KUCHAI",
+            "lat": 3.073952,
+            "lon": 101.659317
+          },
+          {
+            "stop_id": "GOKL1430",
+            "stop_name": "SURAU AZ ZAHRA",
+            "lat": 3.073952,
+            "lon": 101.659317
+          },
+          {
+            "stop_id": "GOKL1431",
+            "stop_name": "OUG PARKLANE",
+            "lat": 3.067999,
+            "lon": 101.6584
+          },
+          {
+            "stop_id": "GOKL1401",
+            "stop_name": "KOMPLEKS KOMUNITI MUHIBBAH",
+            "lat": 3.063439,
+            "lon": 101.659738
+          },
+          {
+            "stop_id": "GOKL1402-2",
+            "stop_name": "LRT MUHIBBAH",
+            "lat": 3.062015,
+            "lon": 101.662132
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "route_id": "GOKL-05-(ORANGE)",
+    "route_short_name": "GOKL 05",
+    "directions": [
+      {
+        "direction_id": 0,
+        "shape_id": "shp_GOKL_5",
+        "route_long_name": "Titiwangsa - MINDEF",
+        "stops": [
+          {
+            "stop_id": "1000968",
+            "stop_name": "HAB TITIWANGSA",
+            "lat": 3.172,
+            "lon": 101.696055
+          },
+          {
+            "stop_id": "1004081",
+            "stop_name": "ISTANA BUDAYA",
+            "lat": 3.173345,
+            "lon": 101.703775
+          },
+          {
+            "stop_id": "1001015",
+            "stop_name": "PUSAT DARAH NEGARA",
+            "lat": 3.172888361,
+            "lon": 101.7057281
+          },
+          {
+            "stop_id": "ORANGE-001",
+            "stop_name": "KLINIK KESIHATAN NEGARA",
+            "lat": 3.171808,
+            "lon": 101.708499
+          },
+          {
+            "stop_id": "1000928",
+            "stop_name": "HOSPITAL PUSRAWI",
+            "lat": 3.170801,
+            "lon": 101.709859
+          },
+          {
+            "stop_id": "ORANGE-002",
+            "stop_name": "SK JLN GURNEY (OPP)",
+            "lat": 3.168779,
+            "lon": 101.715357
+          },
+          {
+            "stop_id": "1001869",
+            "stop_name": "PUSAT LATIHAN TELEKOM",
+            "lat": 3.172606,
+            "lon": 101.718253
+          },
+          {
+            "stop_id": "1002645",
+            "stop_name": "PULAPOL",
+            "lat": 3.174629999,
+            "lon": 101.7196424
+          },
+          {
+            "stop_id": "1001197",
+            "stop_name": "APM",
+            "lat": 3.175513,
+            "lon": 101.721881
+          },
+          {
+            "stop_id": "1002033",
+            "stop_name": "MINDEF",
+            "lat": 3.174968371,
+            "lon": 101.7231748
+          },
+          {
+            "stop_id": "1002338",
+            "stop_name": "MARKAS LOGISTIK TENTERA",
+            "lat": 3.173172,
+            "lon": 101.725706
+          },
+          {
+            "stop_id": "1007519",
+            "stop_name": "GURNEY HEIGHT",
+            "lat": 3.170294,
+            "lon": 101.729042
+          },
+          {
+            "stop_id": "1008146",
+            "stop_name": "CHYMES",
+            "lat": 3.169586,
+            "lon": 101.725548
+          },
+          {
+            "stop_id": "1008147",
+            "stop_name": "PANGSA MURNI",
+            "lat": 3.169061,
+            "lon": 101.723676
+          },
+          {
+            "stop_id": "1008148",
+            "stop_name": "UNIKL",
+            "lat": 3.167245,
+            "lon": 101.720188
+          },
+          {
+            "stop_id": "1000669",
+            "stop_name": "FELDA",
+            "lat": 3.167923,
+            "lon": 101.718741
+          },
+          {
+            "stop_id": "ORANGE-003",
+            "stop_name": "JUPEM",
+            "lat": 3.169825,
+            "lon": 101.717819
+          },
+          {
+            "stop_id": "1003641",
+            "stop_name": "SK JLN GURNEY",
+            "lat": 3.168646213,
+            "lon": 101.7154375
+          },
+          {
+            "stop_id": "1004273",
+            "stop_name": "YAYASAN SELANGOR",
+            "lat": 3.167917,
+            "lon": 101.708834
+          },
+          {
+            "stop_id": "1003642",
+            "stop_name": "SK JLN RAJA MUDA",
+            "lat": 3.167863772,
+            "lon": 101.706486
+          },
+          {
+            "stop_id": "1000945",
+            "stop_name": "KAMPONG BHARU",
+            "lat": 3.167909,
+            "lon": 101.704485
+          },
+          {
+            "stop_id": "1000946",
+            "stop_name": "HOTEL PUTRA MUDA",
+            "lat": 3.167494747,
+            "lon": 101.6995492
+          },
+          {
+            "stop_id": "1000887",
+            "stop_name": "HOSPITAL KUALA LUMPUR (SELATAN)",
+            "lat": 3.170203,
+            "lon": 101.69829
+          },
+          {
+            "stop_id": "1000915",
+            "stop_name": "HOSPITAL KUALA LUMPUR (OPP)",
+            "lat": 3.172681,
+            "lon": 101.699031
+          },
+          {
+            "stop_id": "1000968-2",
+            "stop_name": "HAB TITIWANGSA",
+            "lat": 3.172367,
+            "lon": 101.696152
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "route_id": "GOKL-02-(PURPLE)",
+    "route_short_name": "GOKL 02",
+    "directions": [
+      {
+        "direction_id": 0,
+        "shape_id": "shp_GOKL_2",
+        "route_long_name": "Pasar Seni - Bukit Bintang",
+        "stops": [
+          {
+            "stop_id": "1004346",
+            "stop_name": "HAB PASAR SENI",
+            "lat": 3.143301,
+            "lon": 101.695747
+          },
+          {
+            "stop_id": "1000221",
+            "stop_name": "BANGKOK BANK",
+            "lat": 3.146218,
+            "lon": 101.696775
+          },
+          {
+            "stop_id": "1003883",
+            "stop_name": "MUZIUM TELEKOM",
+            "lat": 3.148382,
+            "lon": 101.6988311
+          },
+          {
+            "stop_id": "1004248",
+            "stop_name": "MENARA OLYMPIA",
+            "lat": 3.148983,
+            "lon": 101.700698
+          },
+          {
+            "stop_id": "1002007",
+            "stop_name": "MENARA KUALA LUMPUR",
+            "lat": 3.150353,
+            "lon": 101.705278
+          },
+          {
+            "stop_id": "1004246",
+            "stop_name": "THE WELD",
+            "lat": 3.150752,
+            "lon": 101.707004
+          },
+          {
+            "stop_id": "1004245",
+            "stop_name": "WISMA FOO YONG",
+            "lat": 3.150377,
+            "lon": 101.70914
+          },
+          {
+            "stop_id": "1004239",
+            "stop_name": "WISMA COSWAY",
+            "lat": 3.150285,
+            "lon": 101.711588
+          },
+          {
+            "stop_id": "1001152",
+            "stop_name": "PAVILLION",
+            "lat": 3.148019,
+            "lon": 101.713394
+          },
+          {
+            "stop_id": "1000958",
+            "stop_name": "BUKIT BINTANG",
+            "lat": 3.147875,
+            "lon": 101.710939
+          },
+          {
+            "stop_id": "1001998",
+            "stop_name": "WISMA BOUSTEAD",
+            "lat": 3.150258,
+            "lon": 101.709178
+          },
+          {
+            "stop_id": "1008254",
+            "stop_name": "WISMA MPL",
+            "lat": 3.150711,
+            "lon": 101.707127
+          },
+          {
+            "stop_id": "1004230",
+            "stop_name": "WISMA BUDIMAN",
+            "lat": 3.149236,
+            "lon": 101.701905
+          },
+          {
+            "stop_id": "1004247",
+            "stop_name": "MENARA OLYMPIA",
+            "lat": 3.14872,
+            "lon": 101.700129
+          },
+          {
+            "stop_id": "1001673",
+            "stop_name": "KOTA RAYA",
+            "lat": 3.145318,
+            "lon": 101.698045
+          },
+          {
+            "stop_id": "1004341",
+            "stop_name": "HAB PASAR SENI",
+            "lat": 3.143047,
+            "lon": 101.695803
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "route_id": "GOKL-03-(RED)",
+    "route_short_name": "GOKL 03",
+    "directions": [
+      {
+        "direction_id": 0,
+        "shape_id": "shp_GOKL_3",
+        "route_long_name": "Titiwangsa - KL Sentral",
+        "stops": [
+          {
+            "stop_id": "1000968",
+            "stop_name": "HAB TITIWANGSA",
+            "lat": 3.172,
+            "lon": 101.696055
+          },
+          {
+            "stop_id": "1000514",
+            "stop_name": "HOSPITAL DAMAI",
+            "lat": 3.169911,
+            "lon": 101.69516
+          },
+          {
+            "stop_id": "1000477",
+            "stop_name": "STN MONOREL CHOW KIT",
+            "lat": 3.167476,
+            "lon": 101.698188
+          },
+          {
+            "stop_id": "1000403",
+            "stop_name": "PASAR CHAW KIT",
+            "lat": 3.164875,
+            "lon": 101.698341
+          },
+          {
+            "stop_id": "1004169",
+            "stop_name": "SRI AMAR",
+            "lat": 3.161888,
+            "lon": 101.697814
+          },
+          {
+            "stop_id": "1001629",
+            "stop_name": "PERTAMA COMPLEX",
+            "lat": 3.157882,
+            "lon": 101.696064
+          },
+          {
+            "stop_id": "1000875",
+            "stop_name": "GLOBE",
+            "lat": 3.155132,
+            "lon": 101.696356
+          },
+          {
+            "stop_id": "1000502",
+            "stop_name": "COLISEUM",
+            "lat": 3.152979,
+            "lon": 101.696515
+          },
+          {
+            "stop_id": "1007530",
+            "stop_name": "KTM KUALA LUMPUR",
+            "lat": 3.139223,
+            "lon": 101.692895
+          },
+          {
+            "stop_id": "1001510",
+            "stop_name": "KL SENTRAL",
+            "lat": 3.134921,
+            "lon": 101.685757
+          },
+          {
+            "stop_id": "1005050",
+            "stop_name": "PLAZA 1 SENTRAL",
+            "lat": 3.131451,
+            "lon": 101.683723
+          },
+          {
+            "stop_id": "1008255",
+            "stop_name": "MUZIUM NEGARA",
+            "lat": 3.137614,
+            "lon": 101.689432
+          },
+          {
+            "stop_id": "1008256",
+            "stop_name": "MASJID NEGARA",
+            "lat": 3.143375,
+            "lon": 101.692826
+          },
+          {
+            "stop_id": "1008257",
+            "stop_name": "DATARAN MERDEKA",
+            "lat": 3.148326,
+            "lon": 101.694106
+          },
+          {
+            "stop_id": "1000533",
+            "stop_name": "MENARA DBKL",
+            "lat": 3.153444,
+            "lon": 101.694644
+          },
+          {
+            "stop_id": "1001984",
+            "stop_name": "MEDAN MARA",
+            "lat": 3.157749,
+            "lon": 101.694623
+          },
+          {
+            "stop_id": "1003257",
+            "stop_name": "WISMA SIME DARBY",
+            "lat": 3.162152,
+            "lon": 101.695653
+          },
+          {
+            "stop_id": "1002694",
+            "stop_name": "TIONG NAM",
+            "lat": 3.165109,
+            "lon": 101.696206
+          },
+          {
+            "stop_id": "1003247",
+            "stop_name": "CHOW KIT (JALAN IPOH)",
+            "lat": 3.167884,
+            "lon": 101.697598
+          },
+          {
+            "stop_id": "RED-001",
+            "stop_name": "IRAMA HOTEL KUALA LUMPUR",
+            "lat": 3.170163,
+            "lon": 101.698305
+          },
+          {
+            "stop_id": "RED-002",
+            "stop_name": "HOSPITAL KUALA LUMPUR (BARAT)",
+            "lat": 3.172683,
+            "lon": 101.69905
+          },
+          {
+            "stop_id": "1000968-2",
+            "stop_name": "HAB TITIWANGSA",
+            "lat": 3.172367,
+            "lon": 101.696152
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "route_id": "GOKL-04-(BLUE)",
+    "route_short_name": "GOKL 04",
+    "directions": [
+      {
+        "direction_id": 0,
+        "shape_id": "shp_GOKL_4",
+        "route_long_name": "Titiwangsa - Wisma Cosway",
+        "stops": [
+          {
+            "stop_id": "1000968",
+            "stop_name": "HAB TITIWANGSA",
+            "lat": 3.172,
+            "lon": 101.696055
+          },
+          {
+            "stop_id": "1000916",
+            "stop_name": "HOSPITAL KUALA LUMPUR (UTARA)",
+            "lat": 3.171491,
+            "lon": 101.698888
+          },
+          {
+            "stop_id": "1002104",
+            "stop_name": "INSTITUT PENYELIDIKAN PERUBATAN",
+            "lat": 3.167642,
+            "lon": 101.699368
+          },
+          {
+            "stop_id": "1001929",
+            "stop_name": "MASJID JAMEK KG. BHARU",
+            "lat": 3.164851,
+            "lon": 101.702948
+          },
+          {
+            "stop_id": "1001422",
+            "stop_name": "SEKOLAH KHAS KG. BHARU",
+            "lat": 3.161673,
+            "lon": 101.70265
+          },
+          {
+            "stop_id": "1002001",
+            "stop_name": "MENARA DBKL 3",
+            "lat": 3.159544,
+            "lon": 101.701971
+          },
+          {
+            "stop_id": "1000901",
+            "stop_name": "HOTEL CONCORDE",
+            "lat": 3.155087,
+            "lon": 101.706326
+          },
+          {
+            "stop_id": "1007526",
+            "stop_name": "LIFE CENTRE",
+            "lat": 3.153375,
+            "lon": 101.708386
+          },
+          {
+            "stop_id": "1004239",
+            "stop_name": "WISMA COSWAY",
+            "lat": 3.150285,
+            "lon": 101.711588
+          },
+          {
+            "stop_id": "1001152",
+            "stop_name": "PAVILLION",
+            "lat": 3.148019,
+            "lon": 101.713394
+          },
+          {
+            "stop_id": "1000958",
+            "stop_name": "BUKIT BINTANG",
+            "lat": 3.147875,
+            "lon": 101.710939
+          },
+          {
+            "stop_id": "1001998",
+            "stop_name": "WISMA BOUSTEAD",
+            "lat": 3.150258,
+            "lon": 101.709178
+          },
+          {
+            "stop_id": "1002004",
+            "stop_name": "MENARA HAP SENG",
+            "lat": 3.155212,
+            "lon": 101.705507
+          },
+          {
+            "stop_id": "1006731",
+            "stop_name": "STESEN MONOREL BUKIT NANAS",
+            "lat": 3.156134,
+            "lon": 101.704774
+          },
+          {
+            "stop_id": "1001798",
+            "stop_name": "STESEN LRT DANG WANGI",
+            "lat": 3.156246,
+            "lon": 101.702911
+          },
+          {
+            "stop_id": "BLUE-001",
+            "stop_name": "JAKEL MALL (OPP)",
+            "lat": 3.153545,
+            "lon": 101.70086
+          },
+          {
+            "stop_id": "1000823",
+            "stop_name": "MUNSHI ABDULLAH",
+            "lat": 3.153266,
+            "lon": 101.698563
+          },
+          {
+            "stop_id": "BLUE-002",
+            "stop_name": "SOGO",
+            "lat": 3.156743,
+            "lon": 101.695361
+          },
+          {
+            "stop_id": "1001984",
+            "stop_name": "MEDAN MARA",
+            "lat": 3.157749,
+            "lon": 101.694623
+          },
+          {
+            "stop_id": "1003257",
+            "stop_name": "WISMA SIME DARBY",
+            "lat": 3.162152,
+            "lon": 101.695653
+          },
+          {
+            "stop_id": "1002694",
+            "stop_name": "TIONG NAM",
+            "lat": 3.165109,
+            "lon": 101.696206
+          },
+          {
+            "stop_id": "1003247",
+            "stop_name": "CHOW KIT (JALAN IPOH)",
+            "lat": 3.167884,
+            "lon": 101.697598
+          },
+          {
+            "stop_id": "RED-001",
+            "stop_name": "IRAMA HOTEL KUALA LUMPUR",
+            "lat": 3.170163,
+            "lon": 101.698305
+          },
+          {
+            "stop_id": "RED-002",
+            "stop_name": "HOSPITAL KUALA LUMPUR (BARAT)",
+            "lat": 3.172683,
+            "lon": 101.69905
+          },
+          {
+            "stop_id": "1000968-2",
+            "stop_name": "HAB TITIWANGSA",
+            "lat": 3.172367,
+            "lon": 101.696152
+          }
+        ]
+      }
+    ]
   }
 ]
