@@ -306,9 +306,7 @@ export function DrawerMobile({
                 <div className="p-2 py-0 flex justify-between items-center">
                   <div
                     className={`border-2 font-semibold ${
-                      provider === "rkl" &&
-                      route?.directions[0].route_long_name ===
-                        route?.route_short_name
+                      provider === "rkl" && route?.route_id.startsWith("3")
                         ? "border-[#28ab78]"
                         : route.route_id === "B1000"
                         ? "bg-[#115740] border-none"
@@ -434,9 +432,40 @@ export function DrawerMobile({
                             <div
                               className={`w-3 h-3 absolute rounded-full ${
                                 provider === "rkl" &&
-                                route?.directions[0].route_long_name ===
-                                  route?.route_short_name
+                                route.route_id.startsWith("3")
                                   ? "bg-[#28ab78]"
+                                  : route.route_id === "B1000"
+                                  ? "bg-[#115740]"
+                                  : route.route_id === "GOKL-01-(GREEN)"
+                                  ? "bg-green-400"
+                                  : route.route_id === "GOKL-02-(PURPLE)"
+                                  ? "bg-purple-400"
+                                  : route.route_id === "GOKL-03-(RED)"
+                                  ? "bg-red-400"
+                                  : route.route_id === "GOKL-04-(BLUE)"
+                                  ? "bg-blue-400"
+                                  : route.route_id === "GOKL-05-(ORANGE)"
+                                  ? "bg-orange-400"
+                                  : route.route_id === "GOKL-06-(PINK)"
+                                  ? "bg-pink-400"
+                                  : route.route_id === "GOKL-07-(TURQUOISE)"
+                                  ? "bg-teal-400"
+                                  : route.route_id === "GOKL-08-(MAROON)"
+                                  ? "bg-rose-800"
+                                  : route.route_id === "GOKL-09-(CHOCOLATE)"
+                                  ? "bg-amber-700"
+                                  : route.route_id === "GOKL-10-(PARROT-GREEN)"
+                                  ? "bg-lime-400"
+                                  : route.route_id === "GOKL-11-(GREY)"
+                                  ? "bg-gray-400"
+                                  : route.route_id === "GOKL-12-(CREAM)"
+                                  ? "bg-amber-300"
+                                  : route.route_id === "GOKL-13-(MAGENTA)"
+                                  ? "bg-fuchsia-400"
+                                  : route.route_id === "GOKL-14"
+                                  ? "bg-cyan-500"
+                                  : route.route_id === "GOKL-15"
+                                  ? "bg-indigo-400"
                                   : provider !== "rkl" && provider !== "rp"
                                   ? "bg-pink-500"
                                   : "bg-[#78BFF5]"
@@ -451,9 +480,41 @@ export function DrawerMobile({
                               <div
                                 className={` h-full w-1 ${
                                   provider === "rkl" &&
-                                  route?.directions[0].route_long_name ===
-                                    route?.route_short_name
+                                  route.route_id.startsWith("3")
                                     ? "bg-[#28ab78]"
+                                    : route.route_id === "B1000"
+                                    ? "bg-[#115740]"
+                                    : route.route_id === "GOKL-01-(GREEN)"
+                                    ? "bg-green-400"
+                                    : route.route_id === "GOKL-02-(PURPLE)"
+                                    ? "bg-purple-400"
+                                    : route.route_id === "GOKL-03-(RED)"
+                                    ? "bg-red-400"
+                                    : route.route_id === "GOKL-04-(BLUE)"
+                                    ? "bg-blue-400"
+                                    : route.route_id === "GOKL-05-(ORANGE)"
+                                    ? "bg-orange-400"
+                                    : route.route_id === "GOKL-06-(PINK)"
+                                    ? "bg-pink-400"
+                                    : route.route_id === "GOKL-07-(TURQUOISE)"
+                                    ? "bg-teal-400"
+                                    : route.route_id === "GOKL-08-(MAROON)"
+                                    ? "bg-rose-800"
+                                    : route.route_id === "GOKL-09-(CHOCOLATE)"
+                                    ? "bg-amber-700"
+                                    : route.route_id ===
+                                      "GOKL-10-(PARROT-GREEN)"
+                                    ? "bg-lime-400"
+                                    : route.route_id === "GOKL-11-(GREY)"
+                                    ? "bg-gray-400"
+                                    : route.route_id === "GOKL-12-(CREAM)"
+                                    ? "bg-amber-300"
+                                    : route.route_id === "GOKL-13-(MAGENTA)"
+                                    ? "bg-fuchsia-400"
+                                    : route.route_id === "GOKL-14"
+                                    ? "bg-cyan-500"
+                                    : route.route_id === "GOKL-15"
+                                    ? "bg-indigo-400"
                                     : provider !== "rkl" && provider !== "rp"
                                     ? "bg-pink-500"
                                     : "bg-[#87CEFA]"
@@ -645,8 +706,7 @@ export function DrawerMobile({
                                       <div
                                         className={`min-w-12 px-1 h-6 font-semibold flex justify-center items-center text-sm border-2 ${
                                           provider === "rkl" &&
-                                          route?.route_code ===
-                                            route?.route_name
+                                          route?.route_id.startsWith("3")
                                             ? "border-[#28ab78]"
                                             : route?.route_id === "B1000"
                                             ? "bg-[#115740] border-none"

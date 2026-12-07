@@ -698,7 +698,7 @@ export function StopCard({
               title={route.route_name}
               className={`min-w-10 px-1.5 h-6 font-semibold flex justify-center items-center text-xs border-2
                 ${
-                  route.route_id.startsWith("3")
+                  provider === "rkl" && route.route_id.startsWith("3")
                     ? "border-[#28ab78]"
                     : route.route_id === "B1000"
                     ? "bg-[#115740] border-none"
@@ -794,7 +794,7 @@ export function RouteCard({
         </p>
         <div
           className={`min-w-12 px-2 h-6 font-semibold flex justify-center items-center text-sm border-2 ${
-            line.route_id.startsWith("3")
+            provider === "rkl" && line.route_id.startsWith("3")
               ? "border-[#28ab78]"
               : line.route_id === "B1000"
               ? "bg-[#115740] border-none"
