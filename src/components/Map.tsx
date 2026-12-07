@@ -40,6 +40,7 @@ import RapidPenangSchedule from "@/../data/rapid-penang-schedule.json";
 import RapidKLShapes from "@/assets/rkl/rkl_shapes_flipped.json";
 import RapidKLRoutes from "@/assets/rkl/rkl_routes_with_directions.json";
 import RapidKLSchedule from "@/../data/rapid-kl-schedule.json";
+import GOKLSchedule from "@/../data/gokl-schedule.json";
 import MRTFeederShapes from "@/assets/mrt/mrt_shapes_flipped.json";
 import MRTFeederRoutes from "@/assets/mrt/mrt_routes_with_directions.json";
 import MRTFeederSchedule from "@/../data/mrt-feeder-schedule.json";
@@ -271,7 +272,7 @@ function App() {
         );
         setBusSchedule(
           RapidKLRoutes.some((r) => r.route_id === routeId)
-            ? (RapidKLSchedule as unknown as BusScheduleType)
+            ? ([...RapidKLSchedule, ...GOKLSchedule] as unknown as BusScheduleType)
             : (MRTFeederSchedule as unknown as BusScheduleType),
         );
         break;
@@ -2381,6 +2382,7 @@ export function VehiclesMarker({
     if (userProvider === "rkl") {
       setBusSchedule([
         ...RapidKLSchedule,
+        ...GOKLSchedule,
         ...MRTFeederSchedule,
       ] as unknown as BusScheduleType);
     } else if (userProvider === "ns") {

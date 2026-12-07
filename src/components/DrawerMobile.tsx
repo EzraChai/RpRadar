@@ -32,6 +32,7 @@ import MyBasTrgRoutes from "@/assets/trg/trg_routes_with_shapes.json";
 import MyBasSwRoutes from "@/assets/sw/sw_routes_with_shapes.json";
 import RapidPenangSchedule from "@/../data/rapid-penang-schedule.json";
 import RapidKLSchedule from "@/../data/rapid-kl-schedule.json";
+import GOKLSchedule from "@/../data/gokl-schedule.json";
 import MRTFeederSchedule from "@/../data/mrt-feeder-schedule.json";
 import MYBasNSASchedule from "@/../data/ns-a-schedule.json";
 import MYBasNSBSchedule from "@/../data/ns-b-schedule.json";
@@ -98,7 +99,11 @@ export function DrawerMobile({
 
   const [BusSchedule] = useState<BusScheduleType>(() => {
     if (provider === "rkl") {
-      const combinedSchedule = [...RapidKLSchedule, ...MRTFeederSchedule];
+      const combinedSchedule = [
+        ...RapidKLSchedule,
+        ...GOKLSchedule,
+        ...MRTFeederSchedule,
+      ];
       return combinedSchedule as unknown as BusScheduleType;
     } else if (provider === "ns") {
       const combinedSchedule = [...MYBasNSASchedule, ...MYBasNSBSchedule];

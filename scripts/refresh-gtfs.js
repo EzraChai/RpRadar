@@ -22,6 +22,11 @@ const GTFS_TRG_URL =
   "https://api.data.gov.my/gtfs-static/mybas-kuala-terengganu";
 const GTFS_SW_URL = "https://api.data.gov.my/gtfs-static/mybas-kuching";
 const GTFS_KTMB_URL = "https://api.data.gov.my/gtfs-static/ktmb";
+const GOKL_ROUTES_URL =
+  "https://gokl.api.geoxspot.com:8943/v1/routes?routeName=&page=0&size=50";
+
+const goklTimetableUrl = (code) =>
+  `https://gokl.api.geoxspot.com:8943/v1/routes/${code}/timetable`;
 
 const OUTPUT_FILES = {
   rp: {
@@ -83,6 +88,9 @@ const OUTPUT_FILES = {
   ktmb: {
     trips: "data/ktmb-trips.json",
     schedule: "data/ktmb-schedule.json",
+  },
+  gokl: {
+    schedule: "data/gokl-schedule.json",
   },
 };
 
@@ -299,6 +307,137 @@ async function refreshGTFS(url, tripsFilePath, scheduleFilePath) {
   }
 }
 
+// GOKL (geoxspot JSON API, not GTFS zip)
+const GOKL_DAYS = {
+  SUN: 0,
+  MON: 1,
+  TUE: 2,
+  WED: 3,
+  THU: 4,
+  FRI: 5,
+  SAT: 6,
+};
+
+function parseOperationDays(operationDays) {
+  const days = new Set();
+
+  for (const token of operationDays.split(",")) {
+    const day = GOKL_DAYS[token.trim().toUpperCase()];
+    if (day !== undefined) days.add(day);
+  }
+
+  return days;
+}
+
+function expandOperationDays(days, maxDays = 14) {
+  const dates = [];
+
+  const yesterday = new Date();
+  yesterday.setDate(yesterday.getDate() - 1);
+
+  let count = 0;
+
+  for (let i = 0; i < 30 && count < maxDays; i++) {
+    const d = new Date(yesterday);
+    d.setDate(yesterday.getDate() + i);
+
+    if (days.has(d.getDay())) {
+      dates.push(d.toISOString().slice(0, 10).replace(/-/g, ""));
+      count++;
+    }
+  }
+
+  return dates;
+}
+
+function normalizeTime(time) {
+  const parts = time.split(":");
+  while (parts.length < 3) parts.push("00");
+  return parts.map((p) => p.padStart(2, "0")).join(":");
+}
+
+async function fetchJson(url) {
+  const res = await fetch(url);
+  if (!res.ok) {
+    throw new Error(`Request failed ${res.status}: ${url}`);
+  }
+  return res.json();
+}
+
+async function refreshGOKL(routesUrl, scheduleFilePath) {
+  const routes = [];
+
+  // routes list is paginated; size=50 covers all GOKL routes in one page
+  for (let page = 0; page < 5; page++) {
+    const url = routesUrl.replace(
+      "page=0",
+      `page=${page}`,
+    );
+
+    const data = await fetchJson(url);
+    const items = data?.data?.items || [];
+
+    routes.push(...items);
+
+    if (items.length < 50) break;
+  }
+
+  console.log(`GOKL: fetched ${routes.length} routes`);
+
+  const flattened = [];
+
+  for (const route of routes) {
+    try {
+      const timetable = await fetchJson(goklTimetableUrl(route.code));
+      const timeTables = timetable?.data?.timeTables || [];
+
+      for (const tt of timeTables) {
+        const days = parseOperationDays(tt.operationDays || "");
+        if (days.size === 0) continue;
+
+        const dates = expandOperationDays(days);
+        if (dates.length === 0) continue;
+
+        const directions = [
+          { d: 0, times: tt.outboundDepartureTimes || [] },
+          { d: 1, times: tt.inboundDepartureTimes || [] },
+        ];
+
+        for (const { d, times } of directions) {
+          if (times.length === 0) continue;
+
+          const normalized = times
+            .map(normalizeTime)
+            .sort((a, b) => parseTimeToSeconds(a) - parseTimeToSeconds(b));
+
+          const tripIds = normalized.map((t) =>
+            [route.code, d, t.replace(/:/g, "")].join("_"),
+          );
+
+          for (const dt of dates) {
+            flattened.push({
+              r: route.name,
+              d,
+              dt,
+              t: normalized,
+              trip_ids: tripIds,
+            });
+          }
+        }
+      }
+    } catch (err) {
+      console.error(`GOKL ${route.name} (${route.code}): ${err.message}`);
+    }
+  }
+
+  fs.mkdirSync("data", { recursive: true });
+
+  if (flattened.length > 0) {
+    fs.writeFileSync(scheduleFilePath, JSON.stringify(flattened));
+    console.log(`Saved ${scheduleFilePath}`);
+  }
+}
+
 // Rapid Penang
 refreshGTFS(GTFS_RP_URL, OUTPUT_FILES.rp.trips, OUTPUT_FILES.rp.schedule).catch(
   (err) => {
@@ -416,4 +555,10 @@ refreshGTFS(
   OUTPUT_FILES.ktmb.schedule,
 ).catch((err) => {
   console.error(err);
+});
+
+// GOKL
+refreshGOKL(GOKL_ROUTES_URL, OUTPUT_FILES.gokl.schedule).catch((err) => {
+  console.error(err);
+  process.exit(1);
 });
