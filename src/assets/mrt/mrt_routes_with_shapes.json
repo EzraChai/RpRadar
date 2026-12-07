@@ -3,729 +3,546 @@
     "route_id": "30000120",
     "route_code": "T100",
     "route_name": "MRT SUNGAI BULOH - MASJID HOSPITAL SUNGAI BULOH",
-    "shape_ids": [
-      "1000000343"
-    ]
+    "shape_ids": ["1000000343"]
   },
   {
     "route_id": "30000121",
     "route_code": "T101",
     "route_name": "MRT SUNGAI BULOH - BUKIT RAHMAN PUTRA",
-    "shape_ids": [
-      "1000000527"
-    ]
+    "shape_ids": ["1000000527"]
   },
   {
     "route_id": "30000122",
     "route_code": "T102",
     "route_name": "MRT SUNGAI BULOH - AMAN PUTRI",
-    "shape_ids": [
-      "1000000528"
-    ]
+    "shape_ids": ["1000000528"]
   },
   {
     "route_id": "30000145",
     "route_code": "T103",
     "route_name": "MRT DAMANSARA DAMAI - SUTERA DAMANSARA",
-    "shape_ids": [
-      "1000000434"
-    ]
+    "shape_ids": ["1000000434"]
   },
   {
     "route_id": "30000091",
     "route_code": "T104",
     "route_name": "MRT KAMPUNG SELAMAT - KAMPUNG BARU SG BULOH",
-    "shape_ids": [
-      "1000000215"
-    ]
+    "shape_ids": ["1000000215"]
   },
   {
     "route_id": "30000124",
     "route_code": "T105",
     "route_name": "MRT SUNGAI BULOH - TAMAN IMPIAN INDAH",
-    "shape_ids": [
-      "1000000344"
-    ]
+    "shape_ids": ["1000000344"]
   },
   {
     "route_id": "30000132",
     "route_code": "T106",
     "route_name": "MRT SRI DAMANSARA BARAT - BANDAR SRI DAMANSARA",
-    "shape_ids": [
-      "1000000314"
-    ]
+    "shape_ids": ["1000000314"]
   },
   {
     "route_id": "30000133",
     "route_code": "T107",
     "route_name": "MRT SRI DAMANSARA SENTRAL - TAMAN WANGSA PERMAI",
-    "shape_ids": [
-      "1000000595"
-    ]
+    "shape_ids": ["1000000595"]
   },
   {
     "route_id": "30000134",
     "route_code": "T108",
     "route_name": "MRT SRI DAMANSARA SENTRAL - BANDAR MENJALARA",
-    "shape_ids": [
-      "1000000572"
-    ]
+    "shape_ids": ["1000000572"]
   },
   {
     "route_id": "30000135",
     "route_code": "T109",
     "route_name": "MRT SRI DAMANSARA SENTRAL - DESA PARKCITY",
-    "shape_ids": [
-      "1000000573"
-    ]
+    "shape_ids": ["1000000573"]
   },
   {
     "route_id": "30000136",
     "route_code": "T110",
     "route_name": "MRT SRI DAMANSARA TIMUR - TMN DESA JAYA/DESA AMAN PURI",
-    "shape_ids": [
-      "1000000318"
-    ]
+    "shape_ids": ["1000000318"]
   },
   {
     "route_id": "30000140",
     "route_code": "T114",
     "route_name": "MRT METRO PRIMA - BANDAR BARU SELAYANG",
-    "shape_ids": [
-      "1000000529"
-    ]
+    "shape_ids": ["1000000529"]
   },
   {
     "route_id": "30000141",
     "route_code": "T115",
     "route_name": "MRT KEPONG BARU - TAMAN SRI SINAR",
-    "shape_ids": [
-      "1000000323"
-    ]
+    "shape_ids": ["1000000323"]
   },
   {
     "route_id": "30000143",
     "route_code": "T117",
     "route_name": "MRT JINJANG - TAMAN SRI SEGAMBUT",
-    "shape_ids": [
-      "1000000423"
-    ]
+    "shape_ids": ["1000000423"]
   },
   {
     "route_id": "30000184",
     "route_code": "T121",
     "route_name": "MRT SRI DELIMA - TAMAN WAHYU",
-    "shape_ids": [
-      "1000000476"
-    ]
+    "shape_ids": ["1000000476"]
   },
   {
     "route_id": "30000183",
     "route_code": "T152",
     "route_name": "MRT METRO PRIMA - PUSAT BANDAR SELAYANG",
-    "shape_ids": [
-      "1000000530"
-    ]
+    "shape_ids": ["1000000530"]
   },
   {
     "route_id": "30000185",
     "route_code": "T154",
     "route_name": "MRT SUNGAI BULOH - KUANG",
-    "shape_ids": [
-      "1000000538"
-    ]
+    "shape_ids": ["1000000538"]
   },
   {
     "route_id": "30000186",
     "route_code": "T155",
     "route_name": "PINEWOOD COURT - MRT SUNGAI BULOH",
-    "shape_ids": [
-      "1000000585",
-      "1000000586"
-    ]
+    "shape_ids": ["1000000585", "1000000586"]
   },
   {
     "route_id": "30000147",
     "route_code": "T180",
     "route_name": "MRT SENTUL BARAT - BANDAR BARU SENTUL/TAMAN DATO SENU",
-    "shape_ids": [
-      "1000000531"
-    ]
+    "shape_ids": ["1000000531"]
   },
   {
     "route_id": "30000097",
     "route_code": "T305",
     "route_name": "MRT TAMAN MIDAH PINTU B - SRI NILAM",
-    "shape_ids": [
-      "1000000594"
-    ]
+    "shape_ids": ["1000000594"]
   },
   {
     "route_id": "30000075",
     "route_code": "T352",
     "route_name": "MRT COCHRANE - TAMAN SHAMELIN",
-    "shape_ids": [
-      "1000000589"
-    ]
+    "shape_ids": ["1000000589"]
   },
   {
     "route_id": "30000057",
     "route_code": "T400",
     "route_name": "MRT COCHRANE - BANDAR TUN RAZAK",
-    "shape_ids": [
-      "1000000579"
-    ]
+    "shape_ids": ["1000000579"]
   },
   {
     "route_id": "30000058",
     "route_code": "T401",
     "route_name": "MRT COCHRANE - BANDAR SRI PERMAISURI",
-    "shape_ids": [
-      "1000000558"
-    ]
+    "shape_ids": ["1000000558"]
   },
   {
     "route_id": "30000098",
     "route_code": "T402",
     "route_name": "MRT TAMAN MIDAH PINTU A - LRT SALAK SELATAN",
-    "shape_ids": [
-      "1000000567"
-    ]
+    "shape_ids": ["1000000567"]
   },
   {
     "route_id": "30000127",
     "route_code": "T407",
     "route_name": "MRT TUN RAZAK EXCHANGE - TAMAN MALURI / DESA PANDAN",
-    "shape_ids": [
-      "1000000489"
-    ]
+    "shape_ids": ["1000000489"]
   },
   {
     "route_id": "30000064",
     "route_code": "T408",
     "route_name": "MRT TAMAN MUTIARA - TAMAN SEGAR PERDANA",
-    "shape_ids": [
-      "1000000510"
-    ]
+    "shape_ids": ["1000000510"]
   },
   {
     "route_id": "30000038",
     "route_code": "T409",
     "route_name": "MRT TAMAN MUTIARA - TAMAN SUPREME / KETUMBAR HILL",
-    "shape_ids": [
-      "1000000102"
-    ]
+    "shape_ids": ["1000000102"]
   },
   {
     "route_id": "30000040",
     "route_code": "T410",
     "route_name": "MRT TAMAN CONNAUGHT - BANDAR TASIK SELATAN",
-    "shape_ids": [
-      "1000000562"
-    ]
+    "shape_ids": ["1000000562"]
   },
   {
     "route_id": "30000041",
     "route_code": "T411",
     "route_name": "MRT TAMAN CONNAUGHT - TAMAN CHERAS AWANA",
-    "shape_ids": [
-      "1000000310"
-    ]
+    "shape_ids": ["1000000310"]
   },
   {
     "route_id": "30000056",
     "route_code": "T412",
     "route_name": "MRT TAMAN CONNAUGHT - ALAM DAMAI",
-    "shape_ids": [
-      "1000000522"
-    ]
+    "shape_ids": ["1000000522"]
   },
   {
     "route_id": "30000044",
     "route_code": "T413",
     "route_name": "MRT TAMAN SUNTEX - TAMAN KEMACAHAYA",
-    "shape_ids": [
-      "1000000490"
-    ]
+    "shape_ids": ["1000000490"]
   },
   {
     "route_id": "30000045",
     "route_code": "T414",
     "route_name": "MRT SRI RAYA - TAMAN TUN PERAK / TAMAN MEGAH",
-    "shape_ids": [
-      "1000000502"
-    ]
+    "shape_ids": ["1000000502"]
   },
   {
     "route_id": "30000036",
     "route_code": "T415",
     "route_name": "MRT BANDAR TUN HUSSEIN ONN PINTU B - MAHKOTA CHERAS",
-    "shape_ids": [
-      "1000000570"
-    ]
+    "shape_ids": ["1000000570"]
   },
   {
     "route_id": "30000046",
     "route_code": "T416",
     "route_name": "MRT BATU SEBELAS CHERAS - TAMAN CHERAS JAYA",
-    "shape_ids": [
-      "1000000556"
-    ]
+    "shape_ids": ["1000000556"]
   },
   {
     "route_id": "30000069",
     "route_code": "T417",
     "route_name": "MRT BATU 11 CHERAS - TAMAN KARUNMAS",
-    "shape_ids": [
-      "1000000557"
-    ]
+    "shape_ids": ["1000000557"]
   },
   {
     "route_id": "30000169",
     "route_code": "T418",
     "route_name": "MRT CHAN SOW LIN - KENANGA MALL",
-    "shape_ids": [
-      "1000000389"
-    ]
+    "shape_ids": ["1000000389"]
   },
   {
     "route_id": "30000170",
     "route_code": "T419",
     "route_name": "MRT CHAN SOW LIN - RAZAK MANSION",
-    "shape_ids": [
-      "1000000580"
-    ]
+    "shape_ids": ["1000000580"]
   },
   {
     "route_id": "30000128",
     "route_code": "T451",
     "route_name": "MRT STADIUM KAJANG PINTU A - UKM BANGI",
-    "shape_ids": [
-      "1000000429"
-    ]
+    "shape_ids": ["1000000429"]
   },
   {
     "route_id": "30000094",
     "route_code": "T453",
     "route_name": "MRT BUKIT DUKUNG - BANDAR SG. LONG",
-    "shape_ids": [
-      "1000000571"
-    ]
+    "shape_ids": ["1000000571"]
   },
   {
     "route_id": "30000096",
     "route_code": "T455",
     "route_name": "MRT BUKIT DUKUNG - TAMAN SUTERA CHERAS",
-    "shape_ids": [
-      "1000000550"
-    ]
+    "shape_ids": ["1000000550"]
   },
   {
     "route_id": "30000115",
     "route_code": "T457",
     "route_name": "MRT STADIUM KAJANG PINTU A - PRIMA SAUJANA",
-    "shape_ids": [
-      "1000000591"
-    ]
+    "shape_ids": ["1000000591"]
   },
   {
     "route_id": "30000116",
     "route_code": "T458",
     "route_name": "MRT STADIUM KAJANG PINTU A - TAMAN INDAH",
-    "shape_ids": [
-      "1000000551"
-    ]
+    "shape_ids": ["1000000551"]
   },
   {
     "route_id": "30000117",
     "route_code": "T459",
     "route_name": "MRT STADIUM KAJANG - TAMAN JASMIN",
-    "shape_ids": [
-      "1000000552"
-    ]
+    "shape_ids": ["1000000552"]
   },
   {
     "route_id": "30000118",
     "route_code": "T460",
     "route_name": "MRT STADIUM KAJANG - BANDAR TEKNOLOGI",
-    "shape_ids": [
-      "1000000581"
-    ]
+    "shape_ids": ["1000000581"]
   },
   {
     "route_id": "30000100",
     "route_code": "T461",
     "route_name": "MRT KAJANG PINTU A - TAMAN KAJANG UTAMA",
-    "shape_ids": [
-      "1000000560"
-    ]
+    "shape_ids": ["1000000560"]
   },
   {
     "route_id": "30000101",
     "route_code": "T462",
     "route_name": "MRT KAJANG PINTU A - SEKSYEN 8 BANGI",
-    "shape_ids": [
-      "1000000225"
-    ]
+    "shape_ids": ["1000000225"]
   },
   {
     "route_id": "30000102",
     "route_code": "T463",
     "route_name": "MRT KAJANG PINTU A - BANGI SEKSYEN 4",
-    "shape_ids": [
-      "1000000226"
-    ]
+    "shape_ids": ["1000000226"]
   },
   {
     "route_id": "30000129",
     "route_code": "T464",
     "route_name": "MRT STADIUM KAJANG - TERAS JERNANG",
-    "shape_ids": [
-      "1000000295"
-    ]
+    "shape_ids": ["1000000295"]
   },
   {
     "route_id": "30000187",
     "route_code": "T465",
     "route_name": "MRT STADIUM KAJANG - JADE HILLS",
-    "shape_ids": [
-      "1000000561"
-    ]
+    "shape_ids": ["1000000561"]
   },
   {
     "route_id": "30000150",
     "route_code": "T504",
     "route_name": "MRT CYBERJAYA UTARA - CYBER 11",
-    "shape_ids": [
-      "1000000582"
-    ]
+    "shape_ids": ["1000000582"]
   },
   {
     "route_id": "30000151",
     "route_code": "T505",
     "route_name": "MRT CYBERJAYA UTARA - TAMAN PINGGIRAN CYBER",
-    "shape_ids": [
-      "1000000455"
-    ]
+    "shape_ids": ["1000000455"]
   },
   {
     "route_id": "30000152",
     "route_code": "T506",
     "route_name": "MRT CYBERJAYA CITY CENTRE - CYBER 10",
-    "shape_ids": [
-      "1000000503"
-    ]
+    "shape_ids": ["1000000503"]
   },
   {
     "route_id": "30000153",
     "route_code": "T507",
     "route_name": "MRT CYBERJAYA CITY CENTRE - CYBERJAYA TRANSPORT TERMINAL",
-    "shape_ids": [
-      "1000000407"
-    ]
+    "shape_ids": ["1000000407"]
   },
   {
     "route_id": "30000154",
     "route_code": "T509",
     "route_name": "MRT PUTRAJAYA SENTRAL - PRESINT 16/ALAMANDA",
-    "shape_ids": [
-      "1000000495"
-    ]
+    "shape_ids": ["1000000495"]
   },
   {
     "route_id": "30000176",
     "route_code": "T511",
     "route_name": "MRT PUTRAJAYA SENTRAL - PRESINT 4",
-    "shape_ids": [
-      "1000000596"
-    ]
+    "shape_ids": ["1000000596"]
   },
   {
     "route_id": "30000165",
     "route_code": "T543",
     "route_name": "MRT TAMAN EQUINE - PPR PINGGIRAN BUKIT JALIL",
-    "shape_ids": [
-      "1000000583"
-    ]
+    "shape_ids": ["1000000583"]
   },
   {
     "route_id": "30000156",
     "route_code": "T544",
     "route_name": "MRT PUTRA PERMAI - TAMAN LESTARI PUTRA",
-    "shape_ids": [
-      "1000000504"
-    ]
+    "shape_ids": ["1000000504"]
   },
   {
     "route_id": "30000180",
     "route_code": "T545",
     "route_name": "MRT PUTRA PERMAI - LRT PUCHONG PERDANA via TERMINAL PUCHONG UTAMA",
-    "shape_ids": [
-      "1000000460"
-    ]
+    "shape_ids": ["1000000460"]
   },
   {
     "route_id": "30000172",
     "route_code": "T559",
     "route_name": "MRT SUNGAI BESI - KAMPUNG MALAYSIA TAMBAHAN",
-    "shape_ids": [
-      "1000000563"
-    ]
+    "shape_ids": ["1000000563"]
   },
   {
     "route_id": "30000173",
     "route_code": "T560",
     "route_name": "MRT SUNGAI BESI - BANDAR TASIK SELATAN",
-    "shape_ids": [
-      "1000000564"
-    ]
+    "shape_ids": ["1000000564"]
   },
   {
     "route_id": "30000158",
     "route_code": "T561",
     "route_name": "MRT SERDANG RAYA UTARA - THE PARK BUKIT SERDANG",
-    "shape_ids": [
-      "1000000468"
-    ]
+    "shape_ids": ["1000000468"]
   },
   {
     "route_id": "30000174",
     "route_code": "T565",
     "route_name": "MRT SERDANG JAYA - THE MINES",
-    "shape_ids": [
-      "1000000512"
-    ]
+    "shape_ids": ["1000000512"]
   },
   {
     "route_id": "30000167",
     "route_code": "T566",
     "route_name": "MRT UPM - TAMAN BUKIT SERDANG/UNIVERSITI INDAH",
-    "shape_ids": [
-      "1000000385"
-    ]
+    "shape_ids": ["1000000385"]
   },
   {
     "route_id": "30000168",
     "route_code": "T567",
     "route_name": "MRT UPM - TAMAN SRI SERDANG/FAKULTI KEJURUTERAAN",
-    "shape_ids": [
-      "1000000386"
-    ]
+    "shape_ids": ["1000000386"]
   },
   {
     "route_id": "30000166",
     "route_code": "T568",
     "route_name": "MRT UPM - DE CENTRUM MALL",
-    "shape_ids": [
-      "1000000513"
-    ]
+    "shape_ids": ["1000000513"]
   },
   {
     "route_id": "30000181",
     "route_code": "T569",
     "route_name": "MRT SERDANG JAYA - MRT BATU 11 CHERAS",
-    "shape_ids": [
-      "1000000485"
-    ]
+    "shape_ids": ["1000000485"]
   },
   {
     "route_id": "30000161",
     "route_code": "T585",
     "route_name": "MRT KUCHAI - TAMAN DESA",
-    "shape_ids": [
-      "1000000565"
-    ]
+    "shape_ids": ["1000000565"]
   },
   {
     "route_id": "30000162",
     "route_code": "T586",
     "route_name": "MRT KUCHAI - TAMAN OVERSEA UNION",
-    "shape_ids": [
-      "1000000380"
-    ]
+    "shape_ids": ["1000000380"]
   },
   {
     "route_id": "30000163",
     "route_code": "T587",
     "route_name": "MRT KUCHAI - DESA PETALING",
-    "shape_ids": [
-      "1000000566"
-    ]
+    "shape_ids": ["1000000566"]
   },
   {
     "route_id": "30000164",
     "route_code": "T588",
     "route_name": "MRT KUCHAI - JALAN KLANG LAMA",
-    "shape_ids": [
-      "1000000382"
-    ]
+    "shape_ids": ["1000000382"]
   },
   {
     "route_id": "30000171",
     "route_code": "T589",
     "route_name": "MRT TAMAN NAGA EMAS - BANDAR BARU SRI PETALING/SALAK SOUTH GARDEN",
-    "shape_ids": [
-      "1000000506"
-    ]
+    "shape_ids": ["1000000506"]
   },
   {
     "route_id": "30000131",
     "route_code": "T772",
     "route_name": "MRT KWASA SENTRAL - BUKIT SUBANG",
-    "shape_ids": [
-      "1000000575"
-    ]
+    "shape_ids": ["1000000575"]
   },
   {
     "route_id": "30000130",
     "route_code": "T801",
     "route_name": "MRT KWASA SENTRAL - SEKSYEN 6. 7. 8. 9 KOTA DAMANSARA",
-    "shape_ids": [
-      "1000000524"
-    ]
+    "shape_ids": ["1000000524"]
   },
   {
     "route_id": "30000060",
     "route_code": "T802",
     "route_name": "MRT KWASA SENTRAL - SUBANG BESTARI",
-    "shape_ids": [
-      "1000000576"
-    ]
+    "shape_ids": ["1000000576"]
   },
   {
     "route_id": "30000067",
     "route_code": "T803",
     "route_name": "MRT KWASA SENTRAL - SUBANG SURIA",
-    "shape_ids": [
-      "1000000592"
-    ]
+    "shape_ids": ["1000000592"]
   },
   {
     "route_id": "30000062",
     "route_code": "T804",
     "route_name": "MRT KWASA SENTRAL - SUBANG PERDANA",
-    "shape_ids": [
-      "1000000593"
-    ]
+    "shape_ids": ["1000000593"]
   },
   {
     "route_id": "30000085",
     "route_code": "T805",
     "route_name": "MRT KOTA DAMANSARA - SEKSYEN 4 & 5",
-    "shape_ids": [
-      "1000000281"
-    ]
+    "shape_ids": ["1000000281"]
   },
   {
     "route_id": "30000125",
     "route_code": "T807",
     "route_name": "MRT SURIAN - ARA DAMANSARA",
-    "shape_ids": [
-      "1000000590"
-    ]
+    "shape_ids": ["1000000590"]
   },
   {
     "route_id": "30000009",
     "route_code": "T808",
     "route_name": "MRT SURIAN - SEK 11 KOTA DAMANSARA",
-    "shape_ids": [
-      "1000000061"
-    ]
+    "shape_ids": ["1000000061"]
   },
   {
     "route_id": "30000106",
     "route_code": "T809",
     "route_name": "MRT MUTIARA DAMANSARA - DAMANSARA PERDANA",
-    "shape_ids": [
-      "1000000544"
-    ]
+    "shape_ids": ["1000000544"]
   },
   {
     "route_id": "30000105",
     "route_code": "T810",
     "route_name": "MRT MUTIARA DAMANSARA - BUKIT LANJAN",
-    "shape_ids": [
-      "1000000545"
-    ]
+    "shape_ids": ["1000000545"]
   },
   {
     "route_id": "30000010",
     "route_code": "T811",
     "route_name": "MRT BANDAR UTAMA - MUTIARA TROPICANA",
-    "shape_ids": [
-      "1000000555"
-    ]
+    "shape_ids": ["1000000555"]
   },
   {
     "route_id": "30000011",
     "route_code": "T812",
     "route_name": "MRT BANDAR UTAMA - TAMAN TUN DR ISMAIL (NORTH) / KG SG PENCHALA",
-    "shape_ids": [
-      "1000000336"
-    ]
+    "shape_ids": ["1000000336"]
   },
   {
     "route_id": "30000092",
     "route_code": "T813",
     "route_name": "MRT TAMAN TUN DR ISMAIL - SS22",
-    "shape_ids": [
-      "1000000515"
-    ]
+    "shape_ids": ["1000000515"]
   },
   {
     "route_id": "30000093",
     "route_code": "T814",
     "route_name": "MRT TTDI - TTDI",
-    "shape_ids": [
-      "1000000217"
-    ]
+    "shape_ids": ["1000000217"]
   },
   {
     "route_id": "30000016",
     "route_code": "T815",
     "route_name": "MRT PHILEO DAMANSARA - UNIVERSITI MALAYA",
-    "shape_ids": [
-      "1000000306"
-    ]
+    "shape_ids": ["1000000306"]
   },
   {
     "route_id": "30000025",
     "route_code": "T816",
     "route_name": "MRT PHILEO DAMANSARA - SS2",
-    "shape_ids": [
-      "1000000559"
-    ]
+    "shape_ids": ["1000000559"]
   },
   {
     "route_id": "30000026",
     "route_code": "T817",
     "route_name": "MRT PUSAT BANDAR DAMANSARA - MIDVALLEY",
-    "shape_ids": [
-      "1000000369"
-    ]
+    "shape_ids": ["1000000369"]
   },
   {
     "route_id": "30000027",
     "route_code": "T818",
     "route_name": "DESA SRI HARTAMAS - MRT SEMANTAN",
-    "shape_ids": [
-      "1000000534"
-    ]
+    "shape_ids": ["1000000534"]
   },
   {
     "route_id": "30000030",
     "route_code": "T821",
     "route_name": "MRT SEMANTAN - KOMPLEKS MAHKAMAH JALAN DUTA",
-    "shape_ids": [
-      "1000000516"
-    ]
+    "shape_ids": ["1000000516"]
   },
   {
     "route_id": "30000068",
     "route_code": "T852",
     "route_name": "MRT SEMANTAN - MONT KIARA",
-    "shape_ids": [
-      "1000000535"
-    ]
+    "shape_ids": ["1000000535"]
   }
 ]
