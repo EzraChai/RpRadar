@@ -113,6 +113,7 @@ import {
 } from "./ui/select";
 import { Switch } from "./ui/switch";
 import { pusher, AVL_API, GOKL_API } from "@/lib/pusher";
+import { setUserLocation } from "@/lib/user-location-store";
 import type { AvlVehicle, GoklRouteResponse } from "@/lib/pusher";
 import { TrafficLayer } from "./TrafficLayer";
 import { deriveVehicleDirectionBuckets } from "@/lib/vehicle-direction-buckets";
@@ -1697,6 +1698,12 @@ function UserLocation() {
       trackUserLocation
       showUserLocation
       showAccuracyCircle
+      onGeolocate={(e) => {
+        setUserLocation({
+          lat: e.coords.latitude,
+          lon: e.coords.longitude,
+        });
+      }}
     />
   );
 }

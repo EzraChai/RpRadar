@@ -50,6 +50,11 @@ import MyBasSwRoutes from "@/assets/sw/sw_routes_with_shapes.json";
 
 import type { RouteType } from "@/hooks/types";
 import { useStopSearch } from "@/hooks/use-stop-search";
+import {
+  formatDistance,
+  useNearbyStops,
+  useUserLocation,
+} from "@/hooks/use-nearby-stops";
 
 const SNAP_POINTS = [0.26, 0.5, 1];
 
@@ -501,6 +506,12 @@ function SearchSideBar({
   const [filteredStops, setFilteredStops] = useState<typeof allStops>([]);
   const [totalStopMatches, setTotalStopMatches] = useState(0);
 
+  // ----- Nearby stops (no search term) -----
+  const { coords, status: locationStatus } = useUserLocation(
+    searchMode === "stops" && search.trim().length === 0,
+  );
+  const nearbyStops = useNearbyStops(allStops, coords);
+
   useEffect(() => {
     const handler = setTimeout(() => {
       const term = search.trim().toLowerCase();
@@ -609,14 +620,51 @@ function SearchSideBar({
             ),
           )
         ) : search.trim().length === 0 ? (
-          <div className="flex flex-col items-center justify-center py-12 px-4 text-center">
-            <p className="text-sm font-medium text-neutral-700 dark:text-neutral-300">
-              Search by stop name
-            </p>
-            <p className="text-xs text-neutral-400 dark:text-neutral-500 mt-1">
-              Type a name to find stops and their bus routes
-            </p>
-          </div>
+          coords ? (
+            nearbyStops.length === 0 ? (
+              <div className="flex flex-col items-center justify-center py-12 px-4 text-center">
+                <p className="text-sm font-medium text-neutral-700 dark:text-neutral-300">
+                  No stops within 1 km
+                </p>
+                <p className="text-xs text-neutral-400 dark:text-neutral-500 mt-1">
+                  Type a stop name to search further away
+                </p>
+              </div>
+            ) : (
+              <>
+                <p className="text-xs font-semibold uppercase tracking-wide text-neutral-500 dark:text-neutral-400 px-1 pb-2">
+                  Nearby stops
+                </p>
+                {nearbyStops.map((stop, index) => (
+                  <StopCard
+                    key={stop.stop_id}
+                    stop={stop}
+                    index={index}
+                    length={nearbyStops.length}
+                    setOpenSearch={setOpenSearch}
+                    provider={provider}
+                    distance={stop.distance}
+                  />
+                ))}
+              </>
+            )
+          ) : locationStatus === "error" ? (
+            <div className="flex flex-col items-center justify-center py-12 px-4 text-center">
+              <p className="text-sm font-medium text-neutral-700 dark:text-neutral-300">
+                Location unavailable
+              </p>
+              <p className="text-xs text-neutral-400 dark:text-neutral-500 mt-1">
+                Allow location access, or use the find-my-location button on
+                the map
+              </p>
+            </div>
+          ) : (
+            <div className="flex flex-col items-center justify-center py-12 px-4 text-center">
+              <p className="text-sm text-neutral-500 dark:text-neutral-400">
+                Finding stops near you…
+              </p>
+            </div>
+          )
         ) : filteredStops.length === 0 ? (
           <div className="flex flex-col items-center justify-center py-12 px-4 text-center">
             <p className="text-sm font-medium text-neutral-700 dark:text-neutral-300">
@@ -658,6 +706,7 @@ export function StopCard({
   setSnap,
   setOpenSearch,
   provider,
+  distance,
 }: {
   stop: import("@/hooks/use-stop-search").StopResult;
   index: number;
@@ -665,6 +714,7 @@ export function StopCard({
   setSnap?: React.Dispatch<React.SetStateAction<number | string | null>>;
   setOpenSearch?: React.Dispatch<React.SetStateAction<boolean>>;
   provider: string;
+  distance?: number;
 }) {
   return (
     <div
@@ -676,6 +726,11 @@ export function StopCard({
         <p className="text-sm font-medium dark:text-neutral-50 text-neutral-900 leading-tight">
           {stop.stop_name}
         </p>
+        {typeof distance === "number" && (
+          <span className="ml-auto text-xs shrink-0 text-neutral-500 dark:text-neutral-400">
+            {formatDistance(distance)}
+          </span>
+        )}
       </div>
       <div className="flex flex-wrap gap-1.5">
         {stop.routes.map((route) => (

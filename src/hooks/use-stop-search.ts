@@ -18,6 +18,8 @@ import MyBasSwDirections from "@/assets/sw/sw_routes_with_directions.json";
 export interface StopResult {
   stop_id: string;
   stop_name: string;
+  lat?: number;
+  lon?: number;
   routes: {
     route_id: string;
     route_code: string;
@@ -95,6 +97,8 @@ export function useStopSearch(provider: string): StopResult[] {
             stopMap.set(stop.stop_id, {
               stop_id: stop.stop_id,
               stop_name: stop.stop_name,
+              lat: stop.lat,
+              lon: stop.lon,
               routes: [],
             });
           }
